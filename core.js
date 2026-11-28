@@ -3,18 +3,22 @@ const S = {
   cfgs:{
     retenues:clone(DEFAULT_RETENUES), tables:clone(DEFAULT_TABLES), mix:clone(DEFAULT_MIX),
     faussaire:{dictee:clone(DEFAULT_FAUSSAIRE_ACTIVITY), trou:clone(DEFAULT_FAUSSAIRE_ACTIVITY), correction:clone(DEFAULT_FAUSSAIRE_ACTIVITY)},
-    deguiseur:{verbe:clone(DEFAULT_DEGUISEUR_ACTIVITY), habille:clone(DEFAULT_DEGUISEUR_ACTIVITY), infinitif:clone(DEFAULT_DEGUISEUR_ACTIVITY)},
+    deguiseur:{verbe:clone(DEFAULT_DEGUISEUR_ACTIVITY), habille:clone(DEFAULT_DEGUISEUR_ACTIVITY), infinitif:clone(DEFAULT_DEGUISEUR_ACTIVITY), habiller:clone(DEFAULT_DEGUISEUR_HABILLER)},
+    pagaille:{ordre:clone(DEFAULT_PAGAILLE_ACTIVITY), intrus:clone(DEFAULT_PAGAILLE_ACTIVITY)},
     menteur:clone(DEFAULT_MENTEUR_CFG)
   },
   stats:{tries:0,errors:0,best:0,opens:0}, records:{}, mode:"coffre", recKey:"", newRec:false, streak:0,
   q:null, word:null, lastWord:"", spoken:false, item:null, lastItem:"", picked:null, itemIsFaux:false,
   dItem:null, lastDItem:"", selectedTokens:[], verbeStep:"find",
+  cItem:null, lastCItem:"",
+  pItem:null, lastPItem:"", pOrdre:[], pMots:[],
   mItem:null, lastMenteur:"", mAnswered:false,
   input:"", last:"", locked:true, filou:"retenues", activite:"dictee"
 };
 function curCfg(){
   if(S.filou==="faussaire") return (S.cfgs.faussaire && S.cfgs.faussaire[S.activite]) || S.cfgs.faussaire.dictee;
   if(S.filou==="deguiseur") return (S.cfgs.deguiseur && S.cfgs.deguiseur[S.activite]) || S.cfgs.deguiseur.verbe;
+  if(S.filou==="pagaille") return (S.cfgs.pagaille && S.cfgs.pagaille[S.activite]) || S.cfgs.pagaille.ordre;
   return S.cfgs[S.filou] || S.cfgs.retenues;
 }
 const $ = id => document.getElementById(id);
@@ -107,7 +111,7 @@ async function migrateIfNeeded(){
   return id;
 }
 
-const KNOWN_FILOUS_FOR_KEYS = ["retenues","tables","mix","faussaire","deguiseur","menteur"];
+const KNOWN_FILOUS_FOR_KEYS = ["retenues","tables","mix","faussaire","deguiseur","pagaille","menteur"];
 const isScopedRecordKey = k => KNOWN_FILOUS_FOR_KEYS.includes((k.startsWith("montre:")?k.slice(7):k).split(":")[0]);
 /* Charge le paquet complet de données d'UN profil (cfgs, stats, records, filous actifs, minuteur), sans toucher
    à l'état S.* courant : sert à la fois à charger le profil actif (loadActiveProfileData) et à afficher/éditer,
@@ -125,7 +129,12 @@ async function loadProfileBundle(id){
     deguiseur: {
       verbe: mergeCfgFor("deguiseur_verbe", await store.get(pk(CFG_STORE_KEY.deguiseur_verbe,id))),
       habille: mergeCfgFor("deguiseur_habille", await store.get(pk(CFG_STORE_KEY.deguiseur_habille,id))),
-      infinitif: mergeCfgFor("deguiseur_infinitif", await store.get(pk(CFG_STORE_KEY.deguiseur_infinitif,id)))
+      infinitif: mergeCfgFor("deguiseur_infinitif", await store.get(pk(CFG_STORE_KEY.deguiseur_infinitif,id))),
+      habiller: mergeCfgFor("deguiseur_habiller", await store.get(pk(CFG_STORE_KEY.deguiseur_habiller,id)))
+    },
+    pagaille: {
+      ordre: mergeCfgFor("pagaille_ordre", await store.get(pk(CFG_STORE_KEY.pagaille_ordre,id))),
+      intrus: mergeCfgFor("pagaille_intrus", await store.get(pk(CFG_STORE_KEY.pagaille_intrus,id)))
     },
     menteur: mergeCfgFor("menteur", await store.get(pk(CFG_STORE_KEY.menteur,id)))
   };
@@ -133,7 +142,7 @@ async function loadProfileBundle(id){
   const stats = (st && st.tries===undefined) ? st : {}; // ancien format (un seul bloc global) : on repart à zéro, détaillé par épreuve
   const recs = (await store.get(pk("coffre-records",id))) || {};
   const records = Object.keys(recs).every(isScopedRecordKey) ? recs : {}; // anciennes clés non préfixées par filou : on repart à zéro
-  const filousActifs = (await store.get(pk("brigade-filous",id))) || {retenues:true, tables:true, faussaire:true, deguiseur:true, menteur:true};
+  const filousActifs = (await store.get(pk("brigade-filous",id))) || {retenues:true, tables:true, faussaire:true, deguiseur:true, pagaille:true, menteur:true};
   const minuteur = mergeMinuteurCfg(await store.get(pk("coffre-minuteur",id)));
   return {cfgs, stats, records, filousActifs, minuteur};
 }
@@ -217,7 +226,7 @@ function hideAllScreens(){
 }
 
 /* ---------- écran de choix d'épreuve (Faussaire, Déguiseur, ...) ---------- */
-const ACTIVITY_ICON = {faussaire:"faussaire_mot", deguiseur:"deguiseur"};
+const ACTIVITY_ICON = {faussaire:"faussaire_mot", deguiseur:"deguiseur", pagaille:"pagaille"};
 function showActivites(){
   hideAllScreens();
   const f = FILOUS.find(x=>x.id===S.filou);
@@ -248,7 +257,7 @@ let avEditingId = null;
 function openAvatarCreate(editingId){
   avEditingId = editingId || null;
   const existing = editingId ? PROFILES.find(p=>p.id===editingId) : null;
-  avDraft = existing ? {skin:existing.avatar.skin, hair:existing.avatar.hair, eyes:existing.avatar.eyes, hairLength:existing.avatar.hairLength, prenom:existing.prenom} : {...clone(DEFAULT_AVATAR), prenom:""};
+  avDraft = existing ? {skin:existing.avatar.skin, hair:existing.avatar.hair, eyes:existing.avatar.eyes, hairLength:existing.avatar.hairLength, coat:existing.avatar.coat||COAT[0], accessory:existing.avatar.accessory||"aucun", prenom:existing.prenom} : {...clone(DEFAULT_AVATAR), prenom:""};
   $("av-title").textContent = existing ? "Modifier ton profil" : "Crée ton profil";
   $("av-warn").textContent = "";
   fillAvatarCreate();
@@ -277,12 +286,20 @@ function fillAvatarCreate(){
   swatchRow("av-skin", SKIN, "skin");
   swatchRow("av-hair", HAIR, "hair");
   swatchRow("av-eyes", EYES, "eyes");
+  swatchRow("av-coat", COAT, "coat");
   const lr = $("av-length"); lr.innerHTML = "";
   [["court","Court"],["long","Long"]].forEach(([k,label])=>{
     const b=document.createElement("button"); b.type="button"; b.className="chip"; b.textContent=label;
     b.setAttribute("aria-pressed", avDraft.hairLength===k);
     b.addEventListener("click", ()=>{ avDraft.hairLength=k; fillAvatarCreate(); });
     lr.appendChild(b);
+  });
+  const ar = $("av-accessory"); ar.innerHTML = "";
+  ACCESSORY_OPTIONS.forEach(([k,label])=>{
+    const b=document.createElement("button"); b.type="button"; b.className="chip"; b.textContent=label;
+    b.setAttribute("aria-pressed", avDraft.accessory===k);
+    b.addEventListener("click", ()=>{ avDraft.accessory=k; fillAvatarCreate(); });
+    ar.appendChild(b);
   });
   renderNameBox();
 }
@@ -291,7 +308,7 @@ $("av-save").addEventListener("click", async ()=>{
   const prenom = avDraft.prenom.trim();
   if(!prenom){ $("av-warn").textContent = "Écris ton prénom avant d'enregistrer."; return; }
   const niceName = prenom.charAt(0).toUpperCase() + prenom.slice(1);
-  const avatar = {skin:avDraft.skin, hair:avDraft.hair, eyes:avDraft.eyes, hairLength:avDraft.hairLength};
+  const avatar = {skin:avDraft.skin, hair:avDraft.hair, eyes:avDraft.eyes, hairLength:avDraft.hairLength, coat:avDraft.coat, accessory:avDraft.accessory};
   const isNewProfile = !avEditingId;
   if(avEditingId){
     const p = PROFILES.find(x=>x.id===avEditingId);

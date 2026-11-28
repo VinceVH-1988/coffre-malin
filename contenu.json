@@ -1,6 +1,6 @@
 {
- "version": "0.5.0",
- "date": "2026-11-19",
+ "version": "0.9.0",
+ "date": "2026-11-28",
  "dictee": [
   {
    "mot": "lundi",
@@ -444,6 +444,56 @@
    "mot": "même",
    "serie": 8,
    "piege": "ê"
+  },
+  {
+   "mot": "Saint-Nicolas",
+   "serie": 9,
+   "piege": "c (et non k ni qu), deux majuscules et un trait d'union"
+  },
+  {
+   "mot": "le cadeau",
+   "serie": 9,
+   "piege": "eau, pluriel en x"
+  },
+  {
+   "mot": "un bonbon",
+   "serie": 9,
+   "piege": "n devant b (exception), s du pluriel"
+  },
+  {
+   "mot": "du chocolat chaud",
+   "serie": 9,
+   "piege": "t muet, puis d muet"
+  },
+  {
+   "mot": "fatigué",
+   "serie": 9,
+   "piege": "é, ée au féminin"
+  },
+  {
+   "mot": "un nuage",
+   "serie": 9,
+   "piege": "g (et non j)"
+  },
+  {
+   "mot": "le jouet",
+   "serie": 9,
+   "piege": "et, t muet, s du pluriel"
+  },
+  {
+   "mot": "l'enfant",
+   "serie": 9,
+   "piege": "apostrophe, an puis t muet"
+  },
+  {
+   "mot": "un dessin",
+   "serie": 9,
+   "piege": "ss, in"
+  },
+  {
+   "mot": "un âne",
+   "serie": 9,
+   "piege": "â, ss au féminin (une ânesse)"
   }
  ],
  "deguiseur": [
@@ -8781,6 +8831,587 @@
    "type": "pyjama",
    "infinitif": "fermer",
    "serie": 5
+  },
+  {
+   "phrase": "L'inspecteur visite la vieille prison.",
+   "tokens": [
+    "L'inspecteur",
+    "visite",
+    "la",
+    "vieille",
+    "prison."
+   ],
+   "verbeIdx": [
+    1
+   ],
+   "type": "habille",
+   "infinitif": "visiter",
+   "serie": 6,
+   "negatif": "L'inspecteur ne visite pas la vieille prison."
+  },
+  {
+   "phrase": "Nous visitons le bureau du chef.",
+   "tokens": [
+    "Nous",
+    "visitons",
+    "le",
+    "bureau",
+    "du",
+    "chef."
+   ],
+   "verbeIdx": [
+    1
+   ],
+   "type": "habille",
+   "infinitif": "visiter",
+   "serie": 6,
+   "negatif": "Nous ne visitons pas le bureau du chef."
+  },
+  {
+   "phrase": "Tu visites le musée avec la classe.",
+   "tokens": [
+    "Tu",
+    "visites",
+    "le",
+    "musée",
+    "avec",
+    "la",
+    "classe."
+   ],
+   "verbeIdx": [
+    1
+   ],
+   "type": "habille",
+   "infinitif": "visiter",
+   "serie": 6,
+   "negatif": "Tu ne visites pas le musée avec la classe."
+  },
+  {
+   "phrase": "Le filou chante dans sa cellule.",
+   "tokens": [
+    "Le",
+    "filou",
+    "chante",
+    "dans",
+    "sa",
+    "cellule."
+   ],
+   "verbeIdx": [
+    2
+   ],
+   "type": "habille",
+   "infinitif": "chanter",
+   "serie": 6,
+   "negatif": "Le filou ne chante pas dans sa cellule."
+  },
+  {
+   "phrase": "Vous chantez trop fort dans le couloir.",
+   "tokens": [
+    "Vous",
+    "chantez",
+    "trop",
+    "fort",
+    "dans",
+    "le",
+    "couloir."
+   ],
+   "verbeIdx": [
+    1
+   ],
+   "type": "habille",
+   "infinitif": "chanter",
+   "serie": 6,
+   "negatif": "Vous ne chantez pas trop fort dans le couloir."
+  },
+  {
+   "phrase": "Les témoins chantent une chanson connue.",
+   "tokens": [
+    "Les",
+    "témoins",
+    "chantent",
+    "une",
+    "chanson",
+    "connue."
+   ],
+   "verbeIdx": [
+    2
+   ],
+   "type": "habille",
+   "infinitif": "chanter",
+   "serie": 6,
+   "negatif": "Les témoins ne chantent pas une chanson connue."
+  },
+  {
+   "phrase": "Le témoin dessine le visage du voleur.",
+   "tokens": [
+    "Le",
+    "témoin",
+    "dessine",
+    "le",
+    "visage",
+    "du",
+    "voleur."
+   ],
+   "verbeIdx": [
+    2
+   ],
+   "type": "habille",
+   "infinitif": "dessiner",
+   "serie": 6,
+   "negatif": "Le témoin ne dessine pas le visage du voleur."
+  },
+  {
+   "phrase": "Je dessine un plan du quartier.",
+   "tokens": [
+    "Je",
+    "dessine",
+    "un",
+    "plan",
+    "du",
+    "quartier."
+   ],
+   "verbeIdx": [
+    1
+   ],
+   "type": "habille",
+   "infinitif": "dessiner",
+   "serie": 6,
+   "negatif": "Je ne dessine pas un plan du quartier."
+  },
+  {
+   "phrase": "Vous dessinez le plan de la cachette.",
+   "tokens": [
+    "Vous",
+    "dessinez",
+    "le",
+    "plan",
+    "de",
+    "la",
+    "cachette."
+   ],
+   "verbeIdx": [
+    1
+   ],
+   "type": "habille",
+   "infinitif": "dessiner",
+   "serie": 6,
+   "negatif": "Vous ne dessinez pas le plan de la cachette."
+  },
+  {
+   "phrase": "La Brigade cherche une trace de pas.",
+   "tokens": [
+    "La",
+    "Brigade",
+    "cherche",
+    "une",
+    "trace",
+    "de",
+    "pas."
+   ],
+   "verbeIdx": [
+    2
+   ],
+   "type": "habille",
+   "infinitif": "chercher",
+   "serie": 6,
+   "negatif": "La Brigade ne cherche pas une trace de pas."
+  },
+  {
+   "phrase": "Tu cherches la clé sous le tapis.",
+   "tokens": [
+    "Tu",
+    "cherches",
+    "la",
+    "clé",
+    "sous",
+    "le",
+    "tapis."
+   ],
+   "verbeIdx": [
+    1
+   ],
+   "type": "habille",
+   "infinitif": "chercher",
+   "serie": 6,
+   "negatif": "Tu ne cherches pas la clé sous le tapis."
+  },
+  {
+   "phrase": "Le chef cherche un nouvel indice.",
+   "tokens": [
+    "Le",
+    "chef",
+    "cherche",
+    "un",
+    "nouvel",
+    "indice."
+   ],
+   "verbeIdx": [
+    2
+   ],
+   "type": "habille",
+   "infinitif": "chercher",
+   "serie": 6,
+   "negatif": "Le chef ne cherche pas un nouvel indice."
+  },
+  {
+   "phrase": "Le voleur cache son butin dans la cave.",
+   "tokens": [
+    "Le",
+    "voleur",
+    "cache",
+    "son",
+    "butin",
+    "dans",
+    "la",
+    "cave."
+   ],
+   "verbeIdx": [
+    2
+   ],
+   "type": "habille",
+   "infinitif": "cacher",
+   "serie": 6,
+   "negatif": "Le voleur ne cache pas son butin dans la cave."
+  },
+  {
+   "phrase": "Nous cachons le dossier dans le coffre.",
+   "tokens": [
+    "Nous",
+    "cachons",
+    "le",
+    "dossier",
+    "dans",
+    "le",
+    "coffre."
+   ],
+   "verbeIdx": [
+    1
+   ],
+   "type": "habille",
+   "infinitif": "cacher",
+   "serie": 6,
+   "negatif": "Nous ne cachons pas le dossier dans le coffre."
+  },
+  {
+   "phrase": "Tu caches ta fiche sous le cahier.",
+   "tokens": [
+    "Tu",
+    "caches",
+    "ta",
+    "fiche",
+    "sous",
+    "le",
+    "cahier."
+   ],
+   "verbeIdx": [
+    1
+   ],
+   "type": "habille",
+   "infinitif": "cacher",
+   "serie": 6,
+   "negatif": "Tu ne caches pas ta fiche sous le cahier."
+  },
+  {
+   "phrase": "L'inspecteur ouvre le tiroir fermé.",
+   "tokens": [
+    "L'inspecteur",
+    "ouvre",
+    "le",
+    "tiroir",
+    "fermé."
+   ],
+   "verbeIdx": [
+    1
+   ],
+   "type": "habille",
+   "infinitif": "ouvrir",
+   "serie": 6,
+   "negatif": "L'inspecteur n'ouvre pas le tiroir fermé."
+  },
+  {
+   "phrase": "Vous ouvrez la porte du grenier.",
+   "tokens": [
+    "Vous",
+    "ouvrez",
+    "la",
+    "porte",
+    "du",
+    "grenier."
+   ],
+   "verbeIdx": [
+    1
+   ],
+   "type": "habille",
+   "infinitif": "ouvrir",
+   "serie": 6,
+   "negatif": "Vous n'ouvrez pas la porte du grenier."
+  },
+  {
+   "phrase": "Les enfants ouvrent le grand livre.",
+   "tokens": [
+    "Les",
+    "enfants",
+    "ouvrent",
+    "le",
+    "grand",
+    "livre."
+   ],
+   "verbeIdx": [
+    2
+   ],
+   "type": "habille",
+   "infinitif": "ouvrir",
+   "serie": 6,
+   "negatif": "Les enfants n'ouvrent pas le grand livre."
+  },
+  {
+   "phrase": "Le gardien boit son café froid.",
+   "tokens": [
+    "Le",
+    "gardien",
+    "boit",
+    "son",
+    "café",
+    "froid."
+   ],
+   "verbeIdx": [
+    2
+   ],
+   "type": "habille",
+   "infinitif": "boire",
+   "serie": 6,
+   "negatif": "Le gardien ne boit pas son café froid."
+  },
+  {
+   "phrase": "Nous buvons un chocolat chaud.",
+   "tokens": [
+    "Nous",
+    "buvons",
+    "un",
+    "chocolat",
+    "chaud."
+   ],
+   "verbeIdx": [
+    1
+   ],
+   "type": "habille",
+   "infinitif": "boire",
+   "serie": 6,
+   "negatif": "Nous ne buvons pas un chocolat chaud."
+  },
+  {
+   "phrase": "Je bois un verre d'eau fraiche.",
+   "tokens": [
+    "Je",
+    "bois",
+    "un",
+    "verre",
+    "d'eau",
+    "fraiche."
+   ],
+   "verbeIdx": [
+    1
+   ],
+   "type": "habille",
+   "infinitif": "boire",
+   "serie": 6,
+   "negatif": "Je ne bois pas un verre d'eau fraiche."
+  },
+  {
+   "phrase": "Le chien voit une ombre bizarre.",
+   "tokens": [
+    "Le",
+    "chien",
+    "voit",
+    "une",
+    "ombre",
+    "bizarre."
+   ],
+   "verbeIdx": [
+    2
+   ],
+   "type": "habille",
+   "infinitif": "voir",
+   "serie": 6,
+   "negatif": "Le chien ne voit pas une ombre bizarre."
+  },
+  {
+   "phrase": "Vous voyez une lumière dans la cour.",
+   "tokens": [
+    "Vous",
+    "voyez",
+    "une",
+    "lumière",
+    "dans",
+    "la",
+    "cour."
+   ],
+   "verbeIdx": [
+    1
+   ],
+   "type": "habille",
+   "infinitif": "voir",
+   "serie": 6,
+   "negatif": "Vous ne voyez pas une lumière dans la cour."
+  },
+  {
+   "phrase": "Je vois une trace sur le sol.",
+   "tokens": [
+    "Je",
+    "vois",
+    "une",
+    "trace",
+    "sur",
+    "le",
+    "sol."
+   ],
+   "verbeIdx": [
+    1
+   ],
+   "type": "habille",
+   "infinitif": "voir",
+   "serie": 6,
+   "negatif": "Je ne vois pas une trace sur le sol."
+  },
+  {
+   "phrase": "L'inspecteur aime visiter les vieilles maisons.",
+   "tokens": [
+    "L'inspecteur",
+    "aime",
+    "visiter",
+    "les",
+    "vieilles",
+    "maisons."
+   ],
+   "verbeIdx": [
+    2
+   ],
+   "type": "pyjama",
+   "infinitif": "visiter",
+   "serie": 6
+  },
+  {
+   "phrase": "Le filou veut cacher son butin.",
+   "tokens": [
+    "Le",
+    "filou",
+    "veut",
+    "cacher",
+    "son",
+    "butin."
+   ],
+   "verbeIdx": [
+    3
+   ],
+   "type": "pyjama",
+   "infinitif": "cacher",
+   "serie": 6
+  },
+  {
+   "phrase": "Il est facile de cacher une clé.",
+   "tokens": [
+    "Il",
+    "est",
+    "facile",
+    "de",
+    "cacher",
+    "une",
+    "clé."
+   ],
+   "verbeIdx": [
+    4
+   ],
+   "type": "pyjama",
+   "infinitif": "cacher",
+   "serie": 6
+  },
+  {
+   "phrase": "Le gardien oublie de boire son café.",
+   "tokens": [
+    "Le",
+    "gardien",
+    "oublie",
+    "de",
+    "boire",
+    "son",
+    "café."
+   ],
+   "verbeIdx": [
+    4
+   ],
+   "type": "pyjama",
+   "infinitif": "boire",
+   "serie": 6
+  },
+  {
+   "phrase": "Les enfants adorent dessiner des cartes.",
+   "tokens": [
+    "Les",
+    "enfants",
+    "adorent",
+    "dessiner",
+    "des",
+    "cartes."
+   ],
+   "verbeIdx": [
+    3
+   ],
+   "type": "pyjama",
+   "infinitif": "dessiner",
+   "serie": 6
+  },
+  {
+   "phrase": "La classe apprend à chanter une chanson.",
+   "tokens": [
+    "La",
+    "classe",
+    "apprend",
+    "à",
+    "chanter",
+    "une",
+    "chanson."
+   ],
+   "verbeIdx": [
+    4
+   ],
+   "type": "pyjama",
+   "infinitif": "chanter",
+   "serie": 6
+  },
+  {
+   "phrase": "Le témoin refuse de voir le dossier.",
+   "tokens": [
+    "Le",
+    "témoin",
+    "refuse",
+    "de",
+    "voir",
+    "le",
+    "dossier."
+   ],
+   "verbeIdx": [
+    4
+   ],
+   "type": "pyjama",
+   "infinitif": "voir",
+   "serie": 6
+  },
+  {
+   "phrase": "Le chef doit ouvrir le coffre.",
+   "tokens": [
+    "Le",
+    "chef",
+    "doit",
+    "ouvrir",
+    "le",
+    "coffre."
+   ],
+   "verbeIdx": [
+    3
+   ],
+   "type": "pyjama",
+   "infinitif": "ouvrir",
+   "serie": 6
   }
  ],
  "faussaire": [
@@ -10122,6 +10753,226 @@
     "e"
    ],
    "faux": "meme"
+  },
+  {
+   "mot": "Saint-Nicolas",
+   "serie": 9,
+   "piege": "c (et non k ni qu)",
+   "zones": [
+    "Saint-Ni",
+    "c",
+    "olas"
+   ],
+   "blank": 1,
+   "choices": [
+    "c",
+    "k",
+    "qu"
+   ],
+   "faux": "Saint-Nikolas"
+  },
+  {
+   "mot": "les cadeaux",
+   "serie": 9,
+   "piege": "pluriel en x",
+   "zones": [
+    "les cade",
+    "aux",
+    ""
+   ],
+   "blank": 1,
+   "choices": [
+    "aux",
+    "aus",
+    "au"
+   ],
+   "faux": "les cadeaus"
+  },
+  {
+   "mot": "un bonbon",
+   "serie": 9,
+   "piege": "n devant b (exception)",
+   "zones": [
+    "un bo",
+    "n",
+    "bon"
+   ],
+   "blank": 1,
+   "choices": [
+    "n",
+    "m"
+   ],
+   "faux": "un bombon"
+  },
+  {
+   "mot": "des bonbons",
+   "serie": 9,
+   "piege": "s du pluriel",
+   "zones": [
+    "des bonbon",
+    "s",
+    ""
+   ],
+   "blank": 1,
+   "choices": [
+    "s",
+    "x",
+    "t"
+   ],
+   "faux": "des bonbonx"
+  },
+  {
+   "mot": "du chocolat chaud",
+   "serie": 9,
+   "piege": "t muet",
+   "zones": [
+    "du chocola",
+    "t",
+    " chaud"
+   ],
+   "blank": 1,
+   "choices": [
+    "t",
+    "d",
+    "s"
+   ],
+   "faux": "du chocolad chaud"
+  },
+  {
+   "mot": "du chocolat chaud",
+   "serie": 9,
+   "piege": "d muet",
+   "zones": [
+    "du chocolat chau",
+    "d",
+    ""
+   ],
+   "blank": 1,
+   "choices": [
+    "d",
+    "t",
+    "x"
+   ],
+   "faux": "du chocolat chaut"
+  },
+  {
+   "mot": "elle est fatiguée",
+   "serie": 9,
+   "piege": "ée au féminin",
+   "zones": [
+    "elle est fatigu",
+    "ée",
+    ""
+   ],
+   "blank": 1,
+   "choices": [
+    "ée",
+    "é",
+    "er"
+   ],
+   "faux": "elle est fatigué"
+  },
+  {
+   "mot": "un nuage",
+   "serie": 9,
+   "piege": "g (et non j)",
+   "zones": [
+    "un nua",
+    "g",
+    "e"
+   ],
+   "blank": 1,
+   "choices": [
+    "g",
+    "j",
+    "ge"
+   ],
+   "faux": "un nuaje"
+  },
+  {
+   "mot": "des jouets",
+   "serie": 9,
+   "piege": "et à la fin",
+   "zones": [
+    "des jou",
+    "et",
+    "s"
+   ],
+   "blank": 1,
+   "choices": [
+    "et",
+    "ai",
+    "é"
+   ],
+   "faux": "des jouais"
+  },
+  {
+   "mot": "les enfants",
+   "serie": 9,
+   "piege": "t muet avant le s",
+   "zones": [
+    "les enfan",
+    "t",
+    "s"
+   ],
+   "blank": 1,
+   "choices": [
+    "t",
+    "d",
+    "c"
+   ],
+   "faux": "les enfands"
+  },
+  {
+   "mot": "un dessin",
+   "serie": 9,
+   "piege": "in",
+   "zones": [
+    "un dess",
+    "in",
+    ""
+   ],
+   "blank": 1,
+   "choices": [
+    "in",
+    "ain",
+    "ein"
+   ],
+   "faux": "un dessain"
+  },
+  {
+   "mot": "un âne",
+   "serie": 9,
+   "piege": "â",
+   "zones": [
+    "un ",
+    "â",
+    "ne"
+   ],
+   "blank": 1,
+   "choices": [
+    "â",
+    "a",
+    "à"
+   ],
+   "faux": "un ane"
+  },
+  {
+   "mot": "une ânesse",
+   "serie": 9,
+   "piege": "ss au féminin",
+   "zones": [
+    "une âne",
+    "ss",
+    "e"
+   ],
+   "blank": 1,
+   "choices": [
+    "ss",
+    "s",
+    "c"
+   ],
+   "faux": "une ânese"
   }
  ],
  "menteur": [
@@ -10422,6 +11273,2405 @@
    ],
    "reponse": "09",
    "rappel": "Septembre est le 9e mois de l'année : son code est 09."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mois de janvier fait partie de l'hiver.",
+   "reponse": true,
+   "rappel": "Janvier fait partie de l'hiver, qui dure du 21 décembre au 21 mars."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mois de février fait partie de l'hiver.",
+   "reponse": true,
+   "rappel": "Février fait partie de l'hiver, qui dure du 21 décembre au 21 mars."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mois d'avril fait partie du printemps.",
+   "reponse": true,
+   "rappel": "Avril fait partie du printemps, qui dure du 21 mars au 21 juin."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mois de mai fait partie du printemps.",
+   "reponse": true,
+   "rappel": "Mai fait partie du printemps, qui dure du 21 mars au 21 juin."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mois de juillet fait partie de l'été.",
+   "reponse": true,
+   "rappel": "Juillet fait partie de l'été, qui dure du 21 juin au 21 septembre."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mois d'aout fait partie de l'été.",
+   "reponse": true,
+   "rappel": "Aout fait partie de l'été, qui dure du 21 juin au 21 septembre."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mois d'octobre fait partie de l'automne.",
+   "reponse": true,
+   "rappel": "Octobre fait partie de l'automne, qui dure du 21 septembre au 21 décembre."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mois de novembre fait partie de l'automne.",
+   "reponse": true,
+   "rappel": "Novembre fait partie de l'automne, qui dure du 21 septembre au 21 décembre."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mois de janvier fait partie de l'été.",
+   "reponse": false,
+   "rappel": "Non, janvier fait partie de l'hiver, pas de l'été."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mois de mai fait partie de l'hiver.",
+   "reponse": false,
+   "rappel": "Non, mai fait partie du printemps, pas de l'hiver."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mois de juillet fait partie de l'automne.",
+   "reponse": false,
+   "rappel": "Non, juillet fait partie de l'été, pas de l'automne."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mois d'octobre fait partie du printemps.",
+   "reponse": false,
+   "rappel": "Non, octobre fait partie de l'automne, pas du printemps."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mois de février fait partie du printemps.",
+   "reponse": false,
+   "rappel": "Non, février fait partie de l'hiver, pas du printemps."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mois de novembre fait partie de l'été.",
+   "reponse": false,
+   "rappel": "Non, novembre fait partie de l'automne, pas de l'été."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel mois porte le code 01 ?",
+   "choix": [
+    "décembre",
+    "janvier",
+    "novembre"
+   ],
+   "reponse": "janvier",
+   "rappel": "Le code 01 est celui de janvier, le premier mois de l'année."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel mois porte le code 03 ?",
+   "choix": [
+    "février",
+    "mars",
+    "avril"
+   ],
+   "reponse": "mars",
+   "rappel": "Le code 03 est celui de mars."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel mois porte le code 05 ?",
+   "choix": [
+    "avril",
+    "mai",
+    "juin"
+   ],
+   "reponse": "mai",
+   "rappel": "Le code 05 est celui de mai."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel mois porte le code 07 ?",
+   "choix": [
+    "juin",
+    "juillet",
+    "aout"
+   ],
+   "reponse": "juillet",
+   "rappel": "Le code 07 est celui de juillet."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel mois porte le code 09 ?",
+   "choix": [
+    "aout",
+    "septembre",
+    "octobre"
+   ],
+   "reponse": "septembre",
+   "rappel": "Le code 09 est celui de septembre."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel mois porte le code 10 ?",
+   "choix": [
+    "septembre",
+    "octobre",
+    "novembre"
+   ],
+   "reponse": "octobre",
+   "rappel": "Le code 10 est celui d'octobre."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel mois porte le code 11 ?",
+   "choix": [
+    "octobre",
+    "novembre",
+    "décembre"
+   ],
+   "reponse": "novembre",
+   "rappel": "Le code 11 est celui de novembre."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel mois porte le code 12 ?",
+   "choix": [
+    "novembre",
+    "décembre",
+    "janvier"
+   ],
+   "reponse": "décembre",
+   "rappel": "Le code 12 est celui de décembre, le dernier mois de l'année."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mois de février vient juste après janvier.",
+   "reponse": true,
+   "rappel": "Février vient juste après janvier."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mois d'avril vient juste après mars.",
+   "reponse": true,
+   "rappel": "Avril vient juste après mars."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mois de juillet vient juste après juin.",
+   "reponse": true,
+   "rappel": "Juillet vient juste après juin."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mois de septembre vient juste après aout.",
+   "reponse": true,
+   "rappel": "Septembre vient juste après aout."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mois de décembre vient juste après octobre.",
+   "reponse": false,
+   "rappel": "Non, novembre vient entre les deux : octobre, novembre, puis décembre."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mois de juin vient juste après avril.",
+   "reponse": false,
+   "rappel": "Non, mai vient entre les deux : avril, mai, puis juin."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le premier mois de l'année est janvier.",
+   "reponse": true,
+   "rappel": "Janvier est bien le premier mois de l'année, avec le code 01."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le dernier mois de l'année est novembre.",
+   "reponse": false,
+   "rappel": "Non, le dernier mois de l'année est décembre, avec le code 12."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel est le premier mois de l'année ?",
+   "choix": [
+    "décembre",
+    "janvier",
+    "février"
+   ],
+   "reponse": "janvier",
+   "rappel": "Janvier est le premier mois de l'année."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel est le dernier mois de l'année ?",
+   "choix": [
+    "octobre",
+    "novembre",
+    "décembre"
+   ],
+   "reponse": "décembre",
+   "rappel": "Décembre est le dernier mois de l'année."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "L'hiver dure du 21 décembre au 21 mars.",
+   "reponse": true,
+   "rappel": "L'hiver dure bien du 21 décembre au 21 mars."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le printemps dure du 21 mars au 21 juin.",
+   "reponse": true,
+   "rappel": "Le printemps dure bien du 21 mars au 21 juin."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "L'été dure du 21 juin au 21 septembre.",
+   "reponse": true,
+   "rappel": "L'été dure bien du 21 juin au 21 septembre."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le printemps dure du 21 mars au 21 décembre.",
+   "reponse": false,
+   "rappel": "Non, le printemps dure du 21 mars au 21 juin, pas jusqu'au 21 décembre."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quelle saison dure du 21 mars au 21 juin ?",
+   "choix": [
+    "l'hiver",
+    "le printemps",
+    "l'été"
+   ],
+   "reponse": "le printemps",
+   "rappel": "Le printemps dure du 21 mars au 21 juin."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quelle saison dure du 21 septembre au 21 décembre ?",
+   "choix": [
+    "l'été",
+    "l'automne",
+    "l'hiver"
+   ],
+   "reponse": "l'automne",
+   "rappel": "L'automne dure du 21 septembre au 21 décembre."
+  },
+  {
+   "theme": "belgique",
+   "type": "vf",
+   "question": "Le 27 septembre est un jour de congé.",
+   "reponse": true,
+   "rappel": "Le 27 septembre est un jour de congé : c'est la fête de la Fédération Wallonie-Bruxelles."
+  },
+  {
+   "theme": "belgique",
+   "type": "vf",
+   "question": "Le 27 septembre est la fête de la Fédération Wallonie-Bruxelles.",
+   "reponse": true,
+   "rappel": "C'est bien la fête de la Fédération Wallonie-Bruxelles, qui s'appelait avant la Communauté française."
+  },
+  {
+   "theme": "belgique",
+   "type": "vf",
+   "question": "La Fédération Wallonie-Bruxelles s'appelait avant la Communauté française.",
+   "reponse": true,
+   "rappel": "Elle s'appelait avant la Communauté française."
+  },
+  {
+   "theme": "belgique",
+   "type": "vf",
+   "question": "Le 27 septembre est aussi la date de la révolution belge.",
+   "reponse": true,
+   "rappel": "Le 27 septembre est la même date que la révolution belge de 1830."
+  },
+  {
+   "theme": "belgique",
+   "type": "vf",
+   "question": "Après la défaite de Napoléon, le territoire belge est rattaché à la France.",
+   "reponse": false,
+   "rappel": "Non, il est rattaché à la Hollande (les Pays-Bas), dont le roi est Guillaume d'Orange."
+  },
+  {
+   "theme": "belgique",
+   "type": "vf",
+   "question": "Le roi de la Hollande en 1815 s'appelle Guillaume d'Orange.",
+   "reponse": true,
+   "rappel": "Guillaume d'Orange est le roi de la Hollande (les Pays-Bas) en 1815."
+  },
+  {
+   "theme": "belgique",
+   "type": "vf",
+   "question": "La révolte de 1830 éclate à Anvers.",
+   "reponse": false,
+   "rappel": "Non, la révolte de 1830 éclate à Bruxelles : les bruxellois sont mécontents."
+  },
+  {
+   "theme": "belgique",
+   "type": "vf",
+   "question": "La Belgique nait en 1830.",
+   "reponse": true,
+   "rappel": "La Belgique nait en 1830, après la révolte des bruxellois contre les hollandais."
+  },
+  {
+   "theme": "belgique",
+   "type": "vf",
+   "question": "Le 1er roi des belges s'appelle Léopold I.",
+   "reponse": true,
+   "rappel": "Léopold I est le 1er roi des belges, d'origine germanique (allemande)."
+  },
+  {
+   "theme": "belgique",
+   "type": "vf",
+   "question": "Le roi actuel des belges s'appelle le roi Philippe.",
+   "reponse": true,
+   "rappel": "Le roi actuel est le roi Philippe."
+  },
+  {
+   "theme": "belgique",
+   "type": "vf",
+   "question": "La Belgique a 3 langues officielles.",
+   "reponse": true,
+   "rappel": "Les 3 langues officielles sont le français, le néerlandais et l'allemand."
+  },
+  {
+   "theme": "belgique",
+   "type": "vf",
+   "question": "La région flamande parle le néerlandais.",
+   "reponse": true,
+   "rappel": "La région flamande parle le néerlandais."
+  },
+  {
+   "theme": "belgique",
+   "type": "vf",
+   "question": "La Wallonie parle le néerlandais.",
+   "reponse": false,
+   "rappel": "Non, la Wallonie (région wallonne) parle le français et l'allemand."
+  },
+  {
+   "theme": "belgique",
+   "type": "vf",
+   "question": "La région de Bruxelles-Capitale parle le néerlandais et le français.",
+   "reponse": true,
+   "rappel": "La région de Bruxelles-Capitale parle les 2 langues : le néerlandais et le français."
+  },
+  {
+   "theme": "belgique",
+   "type": "vf",
+   "question": "La Fédération Wallonie-Bruxelles s'occupe des routes et des maisons.",
+   "reponse": false,
+   "rappel": "Non, ce sont les régions qui s'occupent des routes et des maisons. La Fédération Wallonie-Bruxelles s'occupe des écoles, de la culture, du sport et de l'aide aux familles."
+  },
+  {
+   "theme": "belgique",
+   "type": "vf",
+   "question": "La Fédération Wallonie-Bruxelles s'occupe des écoles.",
+   "reponse": true,
+   "rappel": "La Fédération Wallonie-Bruxelles organise les écoles, la culture, le sport et l'aide aux familles."
+  },
+  {
+   "theme": "belgique",
+   "type": "vf",
+   "question": "Avant 1830, le territoire belge appartenait à la Hollande.",
+   "reponse": true,
+   "rappel": "Avant 1830, le territoire belge était rattaché à la Hollande (les Pays-Bas)."
+  },
+  {
+   "theme": "belgique",
+   "type": "vf",
+   "question": "Les habitants de Bruxelles s'appellent les bruxellois.",
+   "reponse": true,
+   "rappel": "Les habitants de Bruxelles s'appellent les bruxellois."
+  },
+  {
+   "theme": "belgique",
+   "type": "vf",
+   "question": "Les habitants de la Hollande s'appellent les hollandais.",
+   "reponse": true,
+   "rappel": "Les habitants de la Hollande s'appellent les hollandais."
+  },
+  {
+   "theme": "belgique",
+   "type": "qcm",
+   "question": "Qui était le 1er roi des belges ?",
+   "choix": [
+    "Léopold I",
+    "le roi Philippe",
+    "Guillaume d'Orange"
+   ],
+   "reponse": "Léopold I",
+   "rappel": "Léopold I était le 1er roi des belges."
+  },
+  {
+   "theme": "belgique",
+   "type": "qcm",
+   "question": "Qui est le roi actuel des belges ?",
+   "choix": [
+    "Léopold I",
+    "le roi Philippe",
+    "Guillaume d'Orange"
+   ],
+   "reponse": "le roi Philippe",
+   "rappel": "Le roi actuel des belges est le roi Philippe."
+  },
+  {
+   "theme": "belgique",
+   "type": "qcm",
+   "question": "En quelle année nait la Belgique ?",
+   "choix": [
+    "1815",
+    "1830",
+    "1970"
+   ],
+   "reponse": "1830",
+   "rappel": "La Belgique nait en 1830."
+  },
+  {
+   "theme": "belgique",
+   "type": "qcm",
+   "question": "Quel évènement a lieu en 1815 ?",
+   "choix": [
+    "la naissance de la Belgique",
+    "la défaite de Napoléon",
+    "la fête des morts"
+   ],
+   "reponse": "la défaite de Napoléon",
+   "rappel": "En 1815, c'est la défaite de Napoléon."
+  },
+  {
+   "theme": "belgique",
+   "type": "qcm",
+   "question": "Laquelle de ces langues n'est pas une langue officielle de la Belgique ?",
+   "choix": [
+    "le néerlandais",
+    "l'allemand",
+    "l'anglais"
+   ],
+   "reponse": "l'anglais",
+   "rappel": "Les 3 langues officielles de la Belgique sont le français, le néerlandais et l'allemand."
+  },
+  {
+   "theme": "toussaint",
+   "type": "vf",
+   "question": "Halloween a lieu le 31 octobre.",
+   "reponse": true,
+   "rappel": "Halloween a lieu le 31 octobre."
+  },
+  {
+   "theme": "toussaint",
+   "type": "vf",
+   "question": "Halloween est une fête qui vient des Celtes.",
+   "reponse": true,
+   "rappel": "Halloween est une fête très ancienne qui vient des Celtes."
+  },
+  {
+   "theme": "toussaint",
+   "type": "vf",
+   "question": "Halloween vient de l'expression anglaise « All Hallow's Eve ».",
+   "reponse": true,
+   "rappel": "« All Hallow's Eve » veut dire « la veille de tous les saints »."
+  },
+  {
+   "theme": "toussaint",
+   "type": "vf",
+   "question": "Pour Halloween, on se déguise en monstres, fantômes ou sorcières.",
+   "reponse": true,
+   "rappel": "Pour Halloween, on se déguise en monstres, fantômes ou sorcières."
+  },
+  {
+   "theme": "toussaint",
+   "type": "vf",
+   "question": "Pour Halloween, on sculpte des citrouilles.",
+   "reponse": true,
+   "rappel": "Pour Halloween, on sculpte des citrouilles et on va chercher des bonbons."
+  },
+  {
+   "theme": "toussaint",
+   "type": "vf",
+   "question": "La Toussaint a lieu le 1er novembre.",
+   "reponse": true,
+   "rappel": "La Toussaint a lieu le 1er novembre."
+  },
+  {
+   "theme": "toussaint",
+   "type": "vf",
+   "question": "La Toussaint est un jour férié : il n'y a pas école.",
+   "reponse": true,
+   "rappel": "La Toussaint est un jour férié, sans école."
+  },
+  {
+   "theme": "toussaint",
+   "type": "vf",
+   "question": "La Toussaint est une fête qui célèbre tous les saints.",
+   "reponse": true,
+   "rappel": "La Toussaint célèbre tous les saints, les amis de Jésus."
+  },
+  {
+   "theme": "toussaint",
+   "type": "vf",
+   "question": "Le mot « Toussaint » vient du latin « totus sanctus ».",
+   "reponse": true,
+   "rappel": "« Totus sanctus » veut dire « tous les saints »."
+  },
+  {
+   "theme": "toussaint",
+   "type": "vf",
+   "question": "La fête des morts a lieu le 2 novembre.",
+   "reponse": true,
+   "rappel": "La fête des morts a lieu le 2 novembre, le lendemain de la Toussaint."
+  },
+  {
+   "theme": "toussaint",
+   "type": "vf",
+   "question": "La fête des morts a lieu la veille de la Toussaint.",
+   "reponse": false,
+   "rappel": "Non, la fête des morts a lieu le lendemain de la Toussaint, pas la veille."
+  },
+  {
+   "theme": "toussaint",
+   "type": "vf",
+   "question": "Pendant la fête des morts, on se rend au cimetière pour nettoyer les tombes.",
+   "reponse": true,
+   "rappel": "On se rend au cimetière pour nettoyer les tombes et y déposer des fleurs."
+  },
+  {
+   "theme": "toussaint",
+   "type": "vf",
+   "question": "Pendant la fête des morts, on dépose des chrysanthèmes sur les tombes.",
+   "reponse": true,
+   "rappel": "On dépose des chrysanthèmes sur les tombes."
+  },
+  {
+   "theme": "toussaint",
+   "type": "vf",
+   "question": "Au Mexique, la fête des morts s'appelle « el Día de los Muertos ».",
+   "reponse": true,
+   "rappel": "Au Mexique, c'est un carnaval joyeux avec musique et squelettes colorés."
+  },
+  {
+   "theme": "toussaint",
+   "type": "qcm",
+   "question": "Quand a lieu Halloween ?",
+   "choix": [
+    "le 31 octobre",
+    "le 1er novembre",
+    "le 2 novembre"
+   ],
+   "reponse": "le 31 octobre",
+   "rappel": "Halloween a lieu le 31 octobre."
+  },
+  {
+   "theme": "toussaint",
+   "type": "qcm",
+   "question": "Quand a lieu la Toussaint ?",
+   "choix": [
+    "le 31 octobre",
+    "le 1er novembre",
+    "le 2 novembre"
+   ],
+   "reponse": "le 1er novembre",
+   "rappel": "La Toussaint a lieu le 1er novembre."
+  },
+  {
+   "theme": "toussaint",
+   "type": "qcm",
+   "question": "Quand a lieu la fête des morts ?",
+   "choix": [
+    "le 31 octobre",
+    "le 1er novembre",
+    "le 2 novembre"
+   ],
+   "reponse": "le 2 novembre",
+   "rappel": "La fête des morts a lieu le 2 novembre."
+  },
+  {
+   "theme": "toussaint",
+   "type": "qcm",
+   "question": "D'où vient la fête d'Halloween ?",
+   "choix": [
+    "des Celtes",
+    "des Romains",
+    "des Égyptiens"
+   ],
+   "reponse": "des Celtes",
+   "rappel": "Halloween est une fête très ancienne qui vient des Celtes."
+  },
+  {
+   "theme": "toussaint",
+   "type": "qcm",
+   "question": "D'où vient le mot « Toussaint » ?",
+   "choix": [
+    "du latin",
+    "de l'anglais",
+    "du grec"
+   ],
+   "reponse": "du latin",
+   "rappel": "« Toussaint » vient du latin « totus sanctus », tous les saints."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel jour suit le lundi ?",
+   "choix": [
+    "mardi",
+    "dimanche",
+    "mercredi"
+   ],
+   "reponse": "mardi",
+   "rappel": "Après le lundi vient le mardi."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel jour suit le mardi ?",
+   "choix": [
+    "mercredi",
+    "lundi",
+    "jeudi"
+   ],
+   "reponse": "mercredi",
+   "rappel": "Après le mardi vient le mercredi."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel jour suit le mercredi ?",
+   "choix": [
+    "jeudi",
+    "mardi",
+    "vendredi"
+   ],
+   "reponse": "jeudi",
+   "rappel": "Après le mercredi vient le jeudi."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel jour suit le jeudi ?",
+   "choix": [
+    "vendredi",
+    "mercredi",
+    "samedi"
+   ],
+   "reponse": "vendredi",
+   "rappel": "Après le jeudi vient le vendredi."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel jour suit le vendredi ?",
+   "choix": [
+    "samedi",
+    "jeudi",
+    "dimanche"
+   ],
+   "reponse": "samedi",
+   "rappel": "Après le vendredi vient le samedi."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel jour suit le samedi ?",
+   "choix": [
+    "dimanche",
+    "vendredi",
+    "lundi"
+   ],
+   "reponse": "dimanche",
+   "rappel": "Après le samedi vient le dimanche."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel jour suit le dimanche ?",
+   "choix": [
+    "lundi",
+    "samedi",
+    "mardi"
+   ],
+   "reponse": "lundi",
+   "rappel": "Après le dimanche vient le lundi."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel jour précède le lundi ?",
+   "choix": [
+    "dimanche",
+    "mardi",
+    "samedi"
+   ],
+   "reponse": "dimanche",
+   "rappel": "Avant le lundi vient le dimanche."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel jour précède le mardi ?",
+   "choix": [
+    "lundi",
+    "mercredi",
+    "dimanche"
+   ],
+   "reponse": "lundi",
+   "rappel": "Avant le mardi vient le lundi."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel jour précède le mercredi ?",
+   "choix": [
+    "mardi",
+    "jeudi",
+    "lundi"
+   ],
+   "reponse": "mardi",
+   "rappel": "Avant le mercredi vient le mardi."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel jour précède le jeudi ?",
+   "choix": [
+    "mercredi",
+    "vendredi",
+    "mardi"
+   ],
+   "reponse": "mercredi",
+   "rappel": "Avant le jeudi vient le mercredi."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel jour précède le vendredi ?",
+   "choix": [
+    "jeudi",
+    "samedi",
+    "mercredi"
+   ],
+   "reponse": "jeudi",
+   "rappel": "Avant le vendredi vient le jeudi."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel jour précède le samedi ?",
+   "choix": [
+    "vendredi",
+    "dimanche",
+    "jeudi"
+   ],
+   "reponse": "vendredi",
+   "rappel": "Avant le samedi vient le vendredi."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Quel jour précède le dimanche ?",
+   "choix": [
+    "samedi",
+    "lundi",
+    "vendredi"
+   ],
+   "reponse": "samedi",
+   "rappel": "Avant le dimanche vient le samedi."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Nous sommes mardi. Quel jour serons-nous demain ?",
+   "choix": [
+    "mercredi",
+    "mardi",
+    "lundi"
+   ],
+   "reponse": "mercredi",
+   "rappel": "Le lendemain du mardi, c'est le mercredi."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Nous sommes jeudi. Quel jour serons-nous demain ?",
+   "choix": [
+    "vendredi",
+    "jeudi",
+    "mercredi"
+   ],
+   "reponse": "vendredi",
+   "rappel": "Le lendemain du jeudi, c'est le vendredi."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Nous sommes samedi. Quel jour serons-nous demain ?",
+   "choix": [
+    "dimanche",
+    "samedi",
+    "vendredi"
+   ],
+   "reponse": "dimanche",
+   "rappel": "Le lendemain du samedi, c'est le dimanche."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Nous sommes dimanche. Quel jour serons-nous demain ?",
+   "choix": [
+    "lundi",
+    "dimanche",
+    "samedi"
+   ],
+   "reponse": "lundi",
+   "rappel": "Le lendemain du dimanche, c'est le lundi."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Nous sommes mercredi. Quel jour étions-nous hier ?",
+   "choix": [
+    "mardi",
+    "mercredi",
+    "jeudi"
+   ],
+   "reponse": "mardi",
+   "rappel": "La veille du mercredi, c'est le mardi."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Nous sommes vendredi. Quel jour étions-nous hier ?",
+   "choix": [
+    "jeudi",
+    "vendredi",
+    "samedi"
+   ],
+   "reponse": "jeudi",
+   "rappel": "La veille du vendredi, c'est le jeudi."
+  },
+  {
+   "theme": "temps",
+   "type": "qcm",
+   "question": "Nous sommes dimanche. Quel jour étions-nous hier ?",
+   "choix": [
+    "samedi",
+    "dimanche",
+    "lundi"
+   ],
+   "reponse": "samedi",
+   "rappel": "La veille du dimanche, c'est le samedi."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Il y a sept jours dans une semaine.",
+   "reponse": true,
+   "rappel": "Une semaine compte sept jours, du lundi au dimanche."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "La semaine commence par le lundi.",
+   "reponse": true,
+   "rappel": "Sur le calendrier de la classe, la semaine commence par le lundi."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le dimanche est le dernier jour de la semaine.",
+   "reponse": true,
+   "rappel": "La semaine va du lundi au dimanche."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le dimanche vient juste après le samedi.",
+   "reponse": true,
+   "rappel": "Après le samedi vient le dimanche."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le mercredi vient juste avant le mardi.",
+   "reponse": false,
+   "rappel": "Le mercredi vient juste après le mardi."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Le lundi vient juste après le mardi.",
+   "reponse": false,
+   "rappel": "Le lundi vient juste avant le mardi."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Après le dimanche, la semaine recommence par le lundi.",
+   "reponse": true,
+   "rappel": "Après le dimanche, on recommence par le lundi."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Il y a cinq jours dans une semaine.",
+   "reponse": false,
+   "rappel": "Une semaine compte sept jours."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Décembre a 31 jours.",
+   "reponse": true,
+   "rappel": "Le mois de décembre compte 31 jours."
+  },
+  {
+   "theme": "temps",
+   "type": "vf",
+   "question": "Décembre est le dernier mois de l'année.",
+   "reponse": true,
+   "rappel": "Décembre est le douzième et dernier mois de l'année."
+  }
+ ],
+ "conjugaison": [
+  {
+   "infinitif": "aimer",
+   "pronom": "j'",
+   "radical": "aim",
+   "terminaison": "e",
+   "forme": "aime",
+   "serie": 1
+  },
+  {
+   "infinitif": "aimer",
+   "pronom": "tu",
+   "radical": "aim",
+   "terminaison": "es",
+   "forme": "aimes",
+   "serie": 1
+  },
+  {
+   "infinitif": "aimer",
+   "pronom": "il",
+   "radical": "aim",
+   "terminaison": "e",
+   "forme": "aime",
+   "serie": 1
+  },
+  {
+   "infinitif": "aimer",
+   "pronom": "nous",
+   "radical": "aim",
+   "terminaison": "ons",
+   "forme": "aimons",
+   "serie": 1
+  },
+  {
+   "infinitif": "aimer",
+   "pronom": "vous",
+   "radical": "aim",
+   "terminaison": "ez",
+   "forme": "aimez",
+   "serie": 1
+  },
+  {
+   "infinitif": "aimer",
+   "pronom": "ils",
+   "radical": "aim",
+   "terminaison": "ent",
+   "forme": "aiment",
+   "serie": 1
+  },
+  {
+   "infinitif": "parler",
+   "pronom": "je",
+   "radical": "parl",
+   "terminaison": "e",
+   "forme": "parle",
+   "serie": 1
+  },
+  {
+   "infinitif": "parler",
+   "pronom": "tu",
+   "radical": "parl",
+   "terminaison": "es",
+   "forme": "parles",
+   "serie": 1
+  },
+  {
+   "infinitif": "parler",
+   "pronom": "elle",
+   "radical": "parl",
+   "terminaison": "e",
+   "forme": "parle",
+   "serie": 1
+  },
+  {
+   "infinitif": "parler",
+   "pronom": "nous",
+   "radical": "parl",
+   "terminaison": "ons",
+   "forme": "parlons",
+   "serie": 1
+  },
+  {
+   "infinitif": "parler",
+   "pronom": "vous",
+   "radical": "parl",
+   "terminaison": "ez",
+   "forme": "parlez",
+   "serie": 1
+  },
+  {
+   "infinitif": "parler",
+   "pronom": "elles",
+   "radical": "parl",
+   "terminaison": "ent",
+   "forme": "parlent",
+   "serie": 1
+  },
+  {
+   "infinitif": "écouter",
+   "pronom": "j'",
+   "radical": "écout",
+   "terminaison": "e",
+   "forme": "écoute",
+   "serie": 1
+  },
+  {
+   "infinitif": "écouter",
+   "pronom": "tu",
+   "radical": "écout",
+   "terminaison": "es",
+   "forme": "écoutes",
+   "serie": 1
+  },
+  {
+   "infinitif": "écouter",
+   "pronom": "il",
+   "radical": "écout",
+   "terminaison": "e",
+   "forme": "écoute",
+   "serie": 1
+  },
+  {
+   "infinitif": "écouter",
+   "pronom": "nous",
+   "radical": "écout",
+   "terminaison": "ons",
+   "forme": "écoutons",
+   "serie": 1
+  },
+  {
+   "infinitif": "écouter",
+   "pronom": "vous",
+   "radical": "écout",
+   "terminaison": "ez",
+   "forme": "écoutez",
+   "serie": 1
+  },
+  {
+   "infinitif": "écouter",
+   "pronom": "ils",
+   "radical": "écout",
+   "terminaison": "ent",
+   "forme": "écoutent",
+   "serie": 1
+  },
+  {
+   "infinitif": "chanter",
+   "pronom": "je",
+   "radical": "chant",
+   "terminaison": "e",
+   "forme": "chante",
+   "serie": 1
+  },
+  {
+   "infinitif": "chanter",
+   "pronom": "tu",
+   "radical": "chant",
+   "terminaison": "es",
+   "forme": "chantes",
+   "serie": 1
+  },
+  {
+   "infinitif": "chanter",
+   "pronom": "elle",
+   "radical": "chant",
+   "terminaison": "e",
+   "forme": "chante",
+   "serie": 1
+  },
+  {
+   "infinitif": "chanter",
+   "pronom": "nous",
+   "radical": "chant",
+   "terminaison": "ons",
+   "forme": "chantons",
+   "serie": 1
+  },
+  {
+   "infinitif": "chanter",
+   "pronom": "vous",
+   "radical": "chant",
+   "terminaison": "ez",
+   "forme": "chantez",
+   "serie": 1
+  },
+  {
+   "infinitif": "chanter",
+   "pronom": "elles",
+   "radical": "chant",
+   "terminaison": "ent",
+   "forme": "chantent",
+   "serie": 1
+  }
+ ],
+ "pagaille": [
+  {
+   "type": "ordre",
+   "niveau": 1,
+   "mots": [
+    "bureau",
+    "enquête",
+    "filou",
+    "indice",
+    "loupe"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 1,
+   "mots": [
+    "badge",
+    "cadenas",
+    "dossier",
+    "prison",
+    "témoin"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 1,
+   "mots": [
+    "carnet",
+    "grade",
+    "inspecteur",
+    "rapport",
+    "suspect"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 1,
+   "mots": [
+    "alerte",
+    "coffre",
+    "mystère",
+    "preuve",
+    "voleur"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 1,
+   "mots": [
+    "bagage",
+    "échelle",
+    "fenêtre",
+    "grenier",
+    "lampe"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 1,
+   "mots": [
+    "arbre",
+    "chemin",
+    "forêt",
+    "jardin",
+    "rivière"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 1,
+   "mots": [
+    "avion",
+    "bateau",
+    "camion",
+    "train",
+    "vélo"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 1,
+   "mots": [
+    "cahier",
+    "gomme",
+    "latte",
+    "stylo",
+    "tableau"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 1,
+   "mots": [
+    "canard",
+    "hibou",
+    "lapin",
+    "renard",
+    "souris"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 1,
+   "mots": [
+    "banane",
+    "cerise",
+    "fraise",
+    "orange",
+    "prune"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 1,
+   "mots": [
+    "bonnet",
+    "écharpe",
+    "gant",
+    "pull",
+    "veste"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 1,
+   "mots": [
+    "cuillère",
+    "fourchette",
+    "nappe",
+    "tasse",
+    "verre"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 1,
+   "mots": [
+    "ami",
+    "cousin",
+    "frère",
+    "oncle",
+    "sœur"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 1,
+   "mots": [
+    "colle",
+    "dessin",
+    "feutre",
+    "papier",
+    "règle"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 1,
+   "mots": [
+    "drapeau",
+    "musée",
+    "pays",
+    "roi",
+    "ville"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 1,
+   "mots": [
+    "armoire",
+    "chaise",
+    "divan",
+    "lit",
+    "table"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 1,
+   "mots": [
+    "bruit",
+    "danse",
+    "film",
+    "musique",
+    "théâtre"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 1,
+   "mots": [
+    "chat",
+    "dindon",
+    "mouton",
+    "oie",
+    "vache"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 2,
+   "mots": [
+    "badge",
+    "bijou",
+    "blouse",
+    "botte",
+    "bureau"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 2,
+   "mots": [
+    "cadenas",
+    "chapeau",
+    "cinéma",
+    "coffre",
+    "crayon"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 2,
+   "mots": [
+    "machine",
+    "menteur",
+    "mission",
+    "moustache",
+    "musée"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 2,
+   "mots": [
+    "papier",
+    "pinceau",
+    "police",
+    "preuve",
+    "puzzle"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 2,
+   "mots": [
+    "sac",
+    "secret",
+    "sirop",
+    "soupçon",
+    "stylo"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 2,
+   "mots": [
+    "tableau",
+    "tente",
+    "tigre",
+    "torche",
+    "trésor"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 2,
+   "mots": [
+    "facteur",
+    "fenêtre",
+    "filou",
+    "fleur",
+    "forêt"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 2,
+   "mots": [
+    "gant",
+    "gentil",
+    "girafe",
+    "gomme",
+    "grenier"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 2,
+   "mots": [
+    "lampe",
+    "lettre",
+    "limace",
+    "loupe",
+    "lunettes"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 2,
+   "mots": [
+    "radio",
+    "renard",
+    "rideau",
+    "robot",
+    "ruban"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 2,
+   "mots": [
+    "danse",
+    "dessin",
+    "dimanche",
+    "dossier",
+    "drapeau"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 2,
+   "mots": [
+    "valise",
+    "vélo",
+    "village",
+    "voiture",
+    "vrai"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 2,
+   "mots": [
+    "nappe",
+    "neige",
+    "nid",
+    "nombre",
+    "nuage"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 2,
+   "mots": [
+    "échelle",
+    "enquête",
+    "épice",
+    "escalier",
+    "étoile"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 2,
+   "mots": [
+    "alerte",
+    "ami",
+    "ananas",
+    "arbre",
+    "avion"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 2,
+   "mots": [
+    "cabane",
+    "chemin",
+    "ciseaux",
+    "content",
+    "cuisinier"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 3,
+   "mots": [
+    "bagage",
+    "balle",
+    "banc",
+    "bateau",
+    "bazar"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 3,
+   "mots": [
+    "chapeau",
+    "cheval",
+    "chien",
+    "chocolat",
+    "chuchoter"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 3,
+   "mots": [
+    "machine",
+    "malin",
+    "mandat",
+    "marque",
+    "matin"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 3,
+   "mots": [
+    "poche",
+    "poing",
+    "police",
+    "pompier",
+    "portail"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 3,
+   "mots": [
+    "sabre",
+    "salon",
+    "samedi",
+    "sardine",
+    "sauter"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 3,
+   "mots": [
+    "pagaille",
+    "palais",
+    "panier",
+    "papier",
+    "parc"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 3,
+   "mots": [
+    "cochon",
+    "coffre",
+    "colle",
+    "commode",
+    "corde"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 3,
+   "mots": [
+    "tabouret",
+    "tache",
+    "talon",
+    "tapis",
+    "tartine"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 3,
+   "mots": [
+    "mode",
+    "moineau",
+    "monstre",
+    "morceau",
+    "moustache"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 3,
+   "mots": [
+    "cabane",
+    "cadenas",
+    "cahier",
+    "calcul",
+    "camion"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 3,
+   "mots": [
+    "grain",
+    "grenier",
+    "griffe",
+    "gros",
+    "grue"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 3,
+   "mots": [
+    "trace",
+    "trésor",
+    "tricot",
+    "trou",
+    "truc"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 3,
+   "mots": [
+    "place",
+    "plein",
+    "plier",
+    "plonger",
+    "pluie"
+   ]
+  },
+  {
+   "type": "ordre",
+   "niveau": 3,
+   "mots": [
+    "velours",
+    "vendredi",
+    "verre",
+    "veste",
+    "vêtement"
+   ]
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "bureau",
+    "loupe",
+    "enquête",
+    "filou",
+    "indice"
+   ],
+   "intrus": "loupe",
+   "place": "en dernier, après indice"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "bureau",
+    "enquête",
+    "indice",
+    "loupe",
+    "filou"
+   ],
+   "intrus": "filou",
+   "place": "entre enquête et indice"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "badge",
+    "dossier",
+    "prison",
+    "cadenas",
+    "témoin"
+   ],
+   "intrus": "cadenas",
+   "place": "entre badge et dossier"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "cadenas",
+    "dossier",
+    "badge",
+    "prison",
+    "témoin"
+   ],
+   "intrus": "badge",
+   "place": "en premier, avant cadenas"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "rapport",
+    "carnet",
+    "grade",
+    "inspecteur",
+    "suspect"
+   ],
+   "intrus": "rapport",
+   "place": "entre inspecteur et suspect"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "suspect",
+    "carnet",
+    "grade",
+    "inspecteur",
+    "rapport"
+   ],
+   "intrus": "suspect",
+   "place": "en dernier, après rapport"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "alerte",
+    "coffre",
+    "preuve",
+    "voleur",
+    "mystère"
+   ],
+   "intrus": "mystère",
+   "place": "entre coffre et preuve"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "alerte",
+    "mystère",
+    "preuve",
+    "voleur",
+    "coffre"
+   ],
+   "intrus": "coffre",
+   "place": "entre alerte et mystère"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "bagage",
+    "grenier",
+    "échelle",
+    "fenêtre",
+    "lampe"
+   ],
+   "intrus": "grenier",
+   "place": "entre fenêtre et lampe"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "échelle",
+    "fenêtre",
+    "grenier",
+    "bagage",
+    "lampe"
+   ],
+   "intrus": "bagage",
+   "place": "en premier, avant échelle"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "chemin",
+    "forêt",
+    "arbre",
+    "jardin",
+    "rivière"
+   ],
+   "intrus": "arbre",
+   "place": "en premier, avant chemin"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "arbre",
+    "chemin",
+    "rivière",
+    "forêt",
+    "jardin"
+   ],
+   "intrus": "rivière",
+   "place": "en dernier, après jardin"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "train",
+    "avion",
+    "bateau",
+    "camion",
+    "vélo"
+   ],
+   "intrus": "train",
+   "place": "entre camion et vélo"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "camion",
+    "avion",
+    "bateau",
+    "train",
+    "vélo"
+   ],
+   "intrus": "camion",
+   "place": "entre bateau et train"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "cahier",
+    "latte",
+    "stylo",
+    "gomme",
+    "tableau"
+   ],
+   "intrus": "gomme",
+   "place": "entre cahier et latte"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "cahier",
+    "tableau",
+    "gomme",
+    "latte",
+    "stylo"
+   ],
+   "intrus": "tableau",
+   "place": "en dernier, après stylo"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "hibou",
+    "lapin",
+    "canard",
+    "renard",
+    "souris"
+   ],
+   "intrus": "canard",
+   "place": "en premier, avant hibou"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "canard",
+    "lapin",
+    "renard",
+    "souris",
+    "hibou"
+   ],
+   "intrus": "hibou",
+   "place": "entre canard et lapin"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "banane",
+    "orange",
+    "cerise",
+    "fraise",
+    "prune"
+   ],
+   "intrus": "orange",
+   "place": "entre fraise et prune"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "banane",
+    "fraise",
+    "orange",
+    "cerise",
+    "prune"
+   ],
+   "intrus": "cerise",
+   "place": "entre banane et fraise"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "bonnet",
+    "écharpe",
+    "pull",
+    "veste",
+    "gant"
+   ],
+   "intrus": "gant",
+   "place": "entre écharpe et pull"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "écharpe",
+    "gant",
+    "bonnet",
+    "pull",
+    "veste"
+   ],
+   "intrus": "bonnet",
+   "place": "en premier, avant écharpe"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "verre",
+    "cuillère",
+    "fourchette",
+    "nappe",
+    "tasse"
+   ],
+   "intrus": "verre",
+   "place": "en dernier, après tasse"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "nappe",
+    "cuillère",
+    "fourchette",
+    "tasse",
+    "verre"
+   ],
+   "intrus": "nappe",
+   "place": "entre fourchette et tasse"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "ami",
+    "oncle",
+    "cousin",
+    "frère",
+    "sœur"
+   ],
+   "intrus": "oncle",
+   "place": "entre frère et sœur"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "ami",
+    "sœur",
+    "cousin",
+    "frère",
+    "oncle"
+   ],
+   "intrus": "sœur",
+   "place": "en dernier, après oncle"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "colle",
+    "feutre",
+    "papier",
+    "dessin",
+    "règle"
+   ],
+   "intrus": "dessin",
+   "place": "entre colle et feutre"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "dessin",
+    "feutre",
+    "papier",
+    "colle",
+    "règle"
+   ],
+   "intrus": "colle",
+   "place": "en premier, avant dessin"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "drapeau",
+    "musée",
+    "roi",
+    "ville",
+    "pays"
+   ],
+   "intrus": "pays",
+   "place": "entre musée et roi"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "drapeau",
+    "pays",
+    "roi",
+    "ville",
+    "musée"
+   ],
+   "intrus": "musée",
+   "place": "entre drapeau et pays"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "armoire",
+    "chaise",
+    "table",
+    "divan",
+    "lit"
+   ],
+   "intrus": "table",
+   "place": "en dernier, après lit"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "chaise",
+    "divan",
+    "armoire",
+    "lit",
+    "table"
+   ],
+   "intrus": "armoire",
+   "place": "en premier, avant chaise"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "musique",
+    "bruit",
+    "danse",
+    "film",
+    "théâtre"
+   ],
+   "intrus": "musique",
+   "place": "entre film et théâtre"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "film",
+    "bruit",
+    "danse",
+    "musique",
+    "théâtre"
+   ],
+   "intrus": "film",
+   "place": "entre danse et musique"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "chat",
+    "oie",
+    "dindon",
+    "mouton",
+    "vache"
+   ],
+   "intrus": "oie",
+   "place": "entre mouton et vache"
+  },
+  {
+   "type": "intrus",
+   "niveau": 1,
+   "mots": [
+    "dindon",
+    "mouton",
+    "oie",
+    "chat",
+    "vache"
+   ],
+   "intrus": "chat",
+   "place": "en premier, avant dindon"
+  },
+  {
+   "type": "intrus",
+   "niveau": 2,
+   "mots": [
+    "badge",
+    "botte",
+    "bijou",
+    "blouse",
+    "bureau"
+   ],
+   "intrus": "botte",
+   "place": "entre blouse et bureau"
+  },
+  {
+   "type": "intrus",
+   "niveau": 2,
+   "mots": [
+    "badge",
+    "bijou",
+    "botte",
+    "bureau",
+    "blouse"
+   ],
+   "intrus": "blouse",
+   "place": "entre bijou et botte"
+  },
+  {
+   "type": "intrus",
+   "niveau": 2,
+   "mots": [
+    "cadenas",
+    "cinéma",
+    "coffre",
+    "chapeau",
+    "crayon"
+   ],
+   "intrus": "chapeau",
+   "place": "entre cadenas et cinéma"
+  },
+  {
+   "type": "intrus",
+   "niveau": 2,
+   "mots": [
+    "cadenas",
+    "chapeau",
+    "crayon",
+    "cinéma",
+    "coffre"
+   ],
+   "intrus": "crayon",
+   "place": "en dernier, après coffre"
+  },
+  {
+   "type": "intrus",
+   "niveau": 2,
+   "mots": [
+    "machine",
+    "musée",
+    "menteur",
+    "mission",
+    "moustache"
+   ],
+   "intrus": "musée",
+   "place": "en dernier, après moustache"
+  },
+  {
+   "type": "intrus",
+   "niveau": 2,
+   "mots": [
+    "machine",
+    "mission",
+    "moustache",
+    "menteur",
+    "musée"
+   ],
+   "intrus": "menteur",
+   "place": "entre machine et mission"
+  },
+  {
+   "type": "intrus",
+   "niveau": 2,
+   "mots": [
+    "police",
+    "papier",
+    "pinceau",
+    "preuve",
+    "puzzle"
+   ],
+   "intrus": "police",
+   "place": "entre pinceau et preuve"
+  },
+  {
+   "type": "intrus",
+   "niveau": 2,
+   "mots": [
+    "preuve",
+    "papier",
+    "pinceau",
+    "police",
+    "puzzle"
+   ],
+   "intrus": "preuve",
+   "place": "entre police et puzzle"
+  },
+  {
+   "type": "intrus",
+   "niveau": 2,
+   "mots": [
+    "secret",
+    "sirop",
+    "soupçon",
+    "stylo",
+    "sac"
+   ],
+   "intrus": "sac",
+   "place": "en premier, avant secret"
+  },
+  {
+   "type": "intrus",
+   "niveau": 2,
+   "mots": [
+    "sac",
+    "sirop",
+    "soupçon",
+    "stylo",
+    "secret"
+   ],
+   "intrus": "secret",
+   "place": "entre sac et sirop"
+  },
+  {
+   "type": "intrus",
+   "niveau": 2,
+   "mots": [
+    "tente",
+    "tigre",
+    "tableau",
+    "torche",
+    "trésor"
+   ],
+   "intrus": "tableau",
+   "place": "en premier, avant tente"
+  },
+  {
+   "type": "intrus",
+   "niveau": 2,
+   "mots": [
+    "tableau",
+    "tente",
+    "trésor",
+    "tigre",
+    "torche"
+   ],
+   "intrus": "trésor",
+   "place": "en dernier, après torche"
+  },
+  {
+   "type": "intrus",
+   "niveau": 2,
+   "mots": [
+    "facteur",
+    "fleur",
+    "fenêtre",
+    "filou",
+    "forêt"
+   ],
+   "intrus": "fleur",
+   "place": "entre filou et forêt"
+  },
+  {
+   "type": "intrus",
+   "niveau": 2,
+   "mots": [
+    "filou",
+    "facteur",
+    "fenêtre",
+    "fleur",
+    "forêt"
+   ],
+   "intrus": "filou",
+   "place": "entre fenêtre et fleur"
+  },
+  {
+   "type": "intrus",
+   "niveau": 2,
+   "mots": [
+    "gentil",
+    "girafe",
+    "gomme",
+    "gant",
+    "grenier"
+   ],
+   "intrus": "gant",
+   "place": "en premier, avant gentil"
+  },
+  {
+   "type": "intrus",
+   "niveau": 2,
+   "mots": [
+    "lampe",
+    "limace",
+    "loupe",
+    "lettre",
+    "lunettes"
+   ],
+   "intrus": "lettre",
+   "place": "entre lampe et limace"
   }
  ]
 }
