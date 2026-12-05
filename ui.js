@@ -68,6 +68,11 @@ function scopedKey(filou){
     const c = S.cfgs.deguiseur[act];
     return `deguiseur:${act}:${sorted(c.series).join(",")}`;
   }
+  if(filou==="voleur"){
+    const act = S.activite||"nombre";
+    const c = S.cfgs.voleur[act];
+    return `voleur:${act}:${sorted(c.series).join(",")}`;
+  }
   if(filou==="pagaille"){
     const act = S.activite||"ordre";
     const c = S.cfgs.pagaille[act];
@@ -81,7 +86,8 @@ function scopedKey(filou){
 const PASS_TXT = {avec:"avec passage", sans:"sans passage", mix:"avec ou sans passage"};
 const FAUSSAIRE_ACT_LABEL = {dictee:"Dictée", trou:"Le trou du Faussaire", correction:"Repérer et corriger",
   verbe:"Trouver le verbe", habille:"Habillé ou en pyjama ?", infinitif:"Écrire l'infinitif", habiller:"Habiller les verbes",
-  ordre:"Le grand livre en désordre", intrus:"Trouve l'intrus"};
+  ordre:"Le grand livre en désordre", intrus:"Trouve l'intrus",
+  nombre:"Singulier ou pluriel ?", marque:"La bonne terminaison"};
 const FILOU_LABEL = {retenues:"Le Faussaire des Retenues", tables:"Le Tricheur des Tables", mix:"Calcul mélangé"};
 function describeCombo(combo){
   if(!combo) return "Aucune épreuve réglée";
@@ -98,7 +104,7 @@ function describeKey(key){
   const i = key.indexOf(":");
   const filou = i<0 ? key : key.slice(0,i);
   const rest = i<0 ? "" : key.slice(i+1);
-  if(filou==="faussaire"||filou==="deguiseur"){
+  if(filou==="faussaire"||filou==="deguiseur"||filou==="voleur"){
     const j = rest.indexOf(":");
     const act = j<0 ? rest : rest.slice(0,j);
     const series = j<0 ? "" : rest.slice(j+1);
@@ -197,6 +203,7 @@ function uniteDe(kind){
   if(kind==="verbe"||kind==="habille"||kind==="infinitif") return "phrases";
   if(kind==="habiller") return "verbes";
   if(kind==="ordre"||kind==="intrus") return "listes";
+  if(kind==="nombre"||kind==="marque") return "noms";
   return "mots";
 }
 function leadText(){
@@ -223,6 +230,8 @@ function render(){
   if(kind==="habiller") return renderHabiller();
   if(kind==="ordre") return renderOrdre();
   if(kind==="intrus") return renderIntrus();
+  if(kind==="nombre") return renderNombre();
+  if(kind==="marque") return renderMarque();
   if(!S.q) return;
   const q=S.q, txt = q.form==="cent" ? `${q.a} + ? = 100` : `${q.a} ${SYM[q.op]} ${q.b} =`;
   $("calc").textContent = txt; $("calc").classList.toggle("long", txt.length>10);
@@ -248,15 +257,17 @@ function applyKindUI(){
   const kind = currentKind();
   const isDeg = kind==="verbe"||kind==="habille"||kind==="infinitif"||kind==="habiller";
   const isPag = kind==="ordre"||kind==="intrus";
+  const isVol = kind==="nombre"||kind==="marque";
   $("pad").style.display = kind==="calc" ? "grid" : "none";
   $("dictee-pad").classList.toggle("show", kind==="dictee"||kind==="infinitif"||kind==="habiller");
-  $("choice-pad").classList.toggle("show", kind==="trou"||kind==="correction");
+  $("choice-pad").classList.toggle("show", kind==="trou"||kind==="correction"||kind==="marque");
+  $("nombre-pad").classList.toggle("show", kind==="nombre");
   $("verbe-pad").classList.toggle("show", kind==="verbe");
   $("habille-pad").classList.toggle("show", kind==="habille");
   $("calc").style.display = kind==="calc" ? "block" : "none";
   $("word-listen").style.display = kind==="dictee" ? "inline-block" : "none";
   $("word-note").style.display = kind==="dictee" ? "block" : "none";
-  $("word-zones").style.display = (kind==="trou"||kind==="correction") ? "block" : "none";
+  $("word-zones").style.display = (kind==="trou"||kind==="correction"||isVol) ? "block" : "none";
   $("sentence-zone").style.display = isDeg ? "flex" : "none";
   $("pagaille-zone").style.display = isPag ? "flex" : "none";
   $("pagaille-pad").classList.toggle("show", isPag);
@@ -354,7 +365,7 @@ function submit(){
   if(kind==="infinitif") return submitInfinitif();
   if(kind==="habiller") return submitHabiller();
   if(kind==="ordre") return submitOrdre();
-  if(kind==="intrus") return;
+  if(kind==="intrus"||kind==="nombre"||kind==="marque") return;
   if(kind==="verbe"){ if(S.verbeStep==="infinitif") return submitVerbe(); return; }
   if(kind==="habille") return;
   if(S.locked || !S.input) return;
@@ -521,10 +532,11 @@ async function loadSettingsChild(id){
     faussaire:{dictee:clone(bundle.cfgs.faussaire.dictee), trou:clone(bundle.cfgs.faussaire.trou), correction:clone(bundle.cfgs.faussaire.correction)},
     deguiseur:{verbe:clone(bundle.cfgs.deguiseur.verbe), habille:clone(bundle.cfgs.deguiseur.habille), infinitif:clone(bundle.cfgs.deguiseur.infinitif), habiller:clone(bundle.cfgs.deguiseur.habiller)},
     pagaille:{ordre:clone(bundle.cfgs.pagaille.ordre), intrus:clone(bundle.cfgs.pagaille.intrus)},
+    voleur:{nombre:clone(bundle.cfgs.voleur.nombre), marque:clone(bundle.cfgs.voleur.marque)},
     menteur:clone(bundle.cfgs.menteur),
     minuteur:clone(bundle.minuteur)
   };
-  draftFilousActifs = clone(bundle.filousActifs || {retenues:true, tables:true, faussaire:true, deguiseur:true, pagaille:true, menteur:true});
+  draftFilousActifs = clone(bundle.filousActifs || {retenues:true, tables:true, faussaire:true, deguiseur:true, pagaille:true, voleur:true, menteur:true});
   draftStats = bundle.stats || {};
   draftRecords = bundle.records || {};
   const epreuveTabs = buildEpreuveTabs(draft.deguiseur.verbe.fusionInfinitif !== false);
@@ -537,7 +549,7 @@ function cfgAt(obj, tab){ const i=tab.indexOf(":"); return i<0 ? obj[tab] : obj[
 function hasActiveOps(filouId, c){
   if(filouId==="retenues") return (c.add.on&&c.add.forms.length)||(c.sub.on&&c.sub.forms.length);
   if(filouId==="tables") return (c.mul.on&&(c.mul.tables.length||c.mul.extra.length))||(c.div.on&&c.div.tables.length);
-  if(filouId==="faussaire"||filouId.startsWith("faussaire:")||filouId==="deguiseur"||filouId.startsWith("deguiseur:")||filouId==="pagaille"||filouId.startsWith("pagaille:")) return c.series && c.series.length>0;
+  if(filouId==="faussaire"||filouId.startsWith("faussaire:")||filouId==="deguiseur"||filouId.startsWith("deguiseur:")||filouId==="pagaille"||filouId.startsWith("pagaille:")||filouId==="voleur"||filouId.startsWith("voleur:")) return c.series && c.series.length>0;
   if(filouId==="menteur") return c.themes && c.themes.length>0;
   return true;
 }
@@ -546,7 +558,7 @@ function ensureMinOp(filouId, c){
     c.add.on=true; if(!c.add.forms.length) c.add.forms=["du+u"];
   }else if(filouId==="tables" && !hasActiveOps("tables",c)){
     c.mul.on=true; if(!c.mul.tables.length && !c.mul.extra.length) c.mul.tables=[2,5,10];
-  }else if((filouId==="faussaire"||filouId.startsWith("faussaire:")||filouId==="deguiseur"||filouId.startsWith("deguiseur:")||filouId==="pagaille"||filouId.startsWith("pagaille:")) && !hasActiveOps(filouId,c)){
+  }else if((filouId==="faussaire"||filouId.startsWith("faussaire:")||filouId==="deguiseur"||filouId.startsWith("deguiseur:")||filouId==="pagaille"||filouId.startsWith("pagaille:")||filouId==="voleur"||filouId.startsWith("voleur:")) && !hasActiveOps(filouId,c)){
     c.series=[1];
   }else if(filouId==="menteur" && !hasActiveOps("menteur",c)){
     c.themes=["temps"];
@@ -721,6 +733,12 @@ function fillSettings(){
     for(const sNum of seriesAvailable) sl.appendChild(chip("Série "+sNum, df.series.includes(sNum), ()=>toggleIn(df.series,sNum)));
     if(settingsTab==="deguiseur:verbe") $("s-fusion-infinitif").checked = df.fusionInfinitif !== false;
     if(settingsTab==="deguiseur:habiller") $("s-radical-preecrit").checked = df.radicalPreEcrit !== false;
+  }else if(settingsTab.startsWith("voleur:")){
+    const dv=d;
+    const act = settingsTab.slice("voleur:".length);
+    const seriesAvailable=[...new Set((CONTENU.voleur||[]).filter(x=>x.type===act).map(x=>Number(x.serie)))].sort((a,b)=>a-b);
+    const sl=document.querySelector(`[data-list="${settingsTab}-series"]`); sl.innerHTML="";
+    for(const sNum of seriesAvailable) sl.appendChild(chip("Série "+sNum, dv.series.includes(sNum), ()=>toggleIn(dv.series,sNum)));
   }else if(settingsTab.startsWith("pagaille:")){
     const dp=d;
     const act = settingsTab.slice("pagaille:".length);
@@ -774,7 +792,7 @@ $("s-reset").addEventListener("click",async ()=>{
 $("s-save").addEventListener("click",async ()=>{
   if(!/^\d{4}$/.test(String(draftPin||""))){ $("warn").textContent="Le code du parent doit faire exactement 4 chiffres."; return; }
 
-  for(const key of ["retenues","tables","mix","faussaire:dictee","faussaire:trou","faussaire:correction","deguiseur:verbe","deguiseur:habille","deguiseur:infinitif","deguiseur:habiller","pagaille:ordre","pagaille:intrus"]){
+  for(const key of ["retenues","tables","mix","faussaire:dictee","faussaire:trou","faussaire:correction","deguiseur:verbe","deguiseur:habille","deguiseur:infinitif","deguiseur:habiller","pagaille:ordre","pagaille:intrus","voleur:nombre","voleur:marque"]){
     const d=cfgAt(draft,key);
     d.code = String(d.code||"").replace(/\D/g,"") || "5472";
     d.target = Math.min(20,Math.max(2,parseInt(d.target,10)||6));
@@ -805,6 +823,7 @@ $("s-save").addEventListener("click",async ()=>{
   for(const act of ["dictee","trou","correction"]) ensureMinOp("faussaire:"+act, draft.faussaire[act]);
   for(const act of ["verbe","habille","infinitif","habiller"]) ensureMinOp("deguiseur:"+act, draft.deguiseur[act]);
   for(const act of ["ordre","intrus"]) ensureMinOp("pagaille:"+act, draft.pagaille[act]);
+  for(const act of ["nombre","marque"]) ensureMinOp("voleur:"+act, draft.voleur[act]);
   ensureMinOp("menteur", draft.menteur);
 
   draftFilousActifs = draftFilousActifs || {};
@@ -831,6 +850,8 @@ $("s-save").addEventListener("click",async ()=>{
   await store.set(pk(CFG_STORE_KEY.deguiseur_habiller,settingsChildId), draft.deguiseur.habiller);
   await store.set(pk(CFG_STORE_KEY.pagaille_ordre,settingsChildId), draft.pagaille.ordre);
   await store.set(pk(CFG_STORE_KEY.pagaille_intrus,settingsChildId), draft.pagaille.intrus);
+  await store.set(pk(CFG_STORE_KEY.voleur_nombre,settingsChildId), draft.voleur.nombre);
+  await store.set(pk(CFG_STORE_KEY.voleur_marque,settingsChildId), draft.voleur.marque);
   await store.set(pk(CFG_STORE_KEY.menteur,settingsChildId), draft.menteur);
   PIN = draftPin; await store.set("brigade-pin", PIN);
 
@@ -838,7 +859,7 @@ $("s-save").addEventListener("click",async ()=>{
   if(settingsChildId===ACTIVE_ID){
     S.filousActifs = draftFilousActifs;
     S.minuteur = draft.minuteur;
-    S.cfgs.retenues = dr; S.cfgs.tables = dt; S.cfgs.mix = draft.mix; S.cfgs.faussaire = draft.faussaire; S.cfgs.deguiseur = draft.deguiseur; S.cfgs.pagaille = draft.pagaille; S.cfgs.menteur = draft.menteur;
+    S.cfgs.retenues = dr; S.cfgs.tables = dt; S.cfgs.mix = draft.mix; S.cfgs.faussaire = draft.faussaire; S.cfgs.deguiseur = draft.deguiseur; S.cfgs.pagaille = draft.pagaille; S.cfgs.voleur = draft.voleur; S.cfgs.menteur = draft.menteur;
   }
 
   $("settings").classList.remove("show");

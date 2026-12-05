@@ -62,6 +62,7 @@ function generate(){
   if(kind==="verbe"||kind==="habille"||kind==="infinitif") return generateDItem();
   if(kind==="habiller") return generateCItem();
   if(kind==="ordre"||kind==="intrus") return generatePItem();
+  if(kind==="nombre"||kind==="marque") return generateVItem();
   let q, key, guard=0;
   do{
     const op = pick(activeOpsForFilou(S.filou));

@@ -1,6 +1,6 @@
 {
- "version": "0.10.0",
- "date": "2026-12-05",
+ "version": "0.11.0",
+ "date": "2026-12-14",
  "dictee": [
   {
    "mot": "lundi",
@@ -14920,6 +14920,1308 @@
    ],
    "intrus": "lettre",
    "place": "entre lampe et limace"
+  }
+ ],
+ "voleur": [
+  {
+   "type": "nombre",
+   "groupe": "le bateau",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« le » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "un chapeau",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« un » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ce gâteau",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« ce » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "mon couteau",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« mon » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ton tableau",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« ton » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "le bureau",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« le » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "un drapeau",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« un » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ce château",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« ce » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "mon chameau",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« mon » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ton corbeau",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« ton » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "le rideau",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« le » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "un marteau",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« un » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ce morceau",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« ce » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "mon ruisseau",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« mon » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ton jeu",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« ton » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "le feu",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« le » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "un cheveu",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« un » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ce neveu",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« ce » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "un indice",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« un » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ta preuve",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« ta » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "le carnet",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« le » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "un badge",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« un » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ce dossier",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« ce » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "mon témoin",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« mon » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ton masque",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« ton » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "la lampe",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« la » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "un crayon",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« un » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "une empreinte",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« une » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "mon gardien",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« mon » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ta cellule",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« ta » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "la piste",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« la » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "une trace",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« une » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "cette serrure",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« cette » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "mon message",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« mon » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ton secret",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« ton » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "le mandat",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« le » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "une prison",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« une » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "cette enquête",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« cette » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "mon timbre",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« mon » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ta ville",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« ta » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "le champignon",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« le » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "une rue",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« une » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ce bonbon",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« ce » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "mon dessin",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« mon » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ta lettre",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« ta » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "le village",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« le » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "une bougie",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« une » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "cette fenêtre",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« cette » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ma montre",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« ma » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ton sifflet",
+   "reponse": "singulier",
+   "serie": 1,
+   "aide": "« ton » est un déterminant du singulier."
+  },
+  {
+   "type": "nombre",
+   "groupe": "tes bateaux",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« tes » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ces chapeaux",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« ces » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "trois gâteaux",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« trois » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "deux couteaux",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« deux » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "les tableaux",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« les » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "des bureaux",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« des » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "mes drapeaux",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« mes » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "tes châteaux",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« tes » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ces chameaux",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« ces » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "trois corbeaux",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« trois » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "deux rideaux",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« deux » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "les marteaux",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« les » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "des morceaux",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« des » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "mes ruisseaux",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« mes » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "tes jeux",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« tes » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ces feux",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« ces » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "trois cheveux",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« trois » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "deux neveux",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« deux » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "les indices",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« les » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "des preuves",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« des » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "mes carnets",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« mes » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "tes badges",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« tes » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ces dossiers",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« ces » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "trois témoins",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« trois » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "deux masques",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« deux » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "les lampes",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« les » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "des crayons",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« des » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "mes empreintes",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« mes » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "tes gardiens",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« tes » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ces cellules",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« ces » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "trois pistes",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« trois » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "deux traces",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« deux » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "les serrures",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« les » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "des messages",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« des » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "mes secrets",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« mes » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "tes mandats",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« tes » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ces prisons",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« ces » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "trois enquêtes",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« trois » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "deux timbres",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« deux » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "les villes",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« les » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "des champignons",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« des » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "mes rues",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« mes » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "tes bonbons",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« tes » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "ces dessins",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« ces » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "trois lettres",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« trois » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "deux villages",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« deux » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "les bougies",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« les » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "des fenêtres",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« des » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "mes montres",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« mes » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "nombre",
+   "groupe": "tes sifflets",
+   "reponse": "pluriel",
+   "serie": 1,
+   "aide": "« tes » est un déterminant du pluriel, et le nom porte sa marque."
+  },
+  {
+   "type": "marque",
+   "groupe": "les bateau",
+   "mot": "les bateaux",
+   "fin": "x",
+   "serie": 1,
+   "aide": "« les » annonce plusieurs. Les noms en -eau prennent un x au pluriel."
+  },
+  {
+   "type": "marque",
+   "groupe": "des chapeau",
+   "mot": "des chapeaux",
+   "fin": "x",
+   "serie": 1,
+   "aide": "« des » annonce plusieurs. Les noms en -eau prennent un x au pluriel."
+  },
+  {
+   "type": "marque",
+   "groupe": "mes gâteau",
+   "mot": "mes gâteaux",
+   "fin": "x",
+   "serie": 1,
+   "aide": "« mes » annonce plusieurs. Les noms en -eau prennent un x au pluriel."
+  },
+  {
+   "type": "marque",
+   "groupe": "tes couteau",
+   "mot": "tes couteaux",
+   "fin": "x",
+   "serie": 1,
+   "aide": "« tes » annonce plusieurs. Les noms en -eau prennent un x au pluriel."
+  },
+  {
+   "type": "marque",
+   "groupe": "ces tableau",
+   "mot": "ces tableaux",
+   "fin": "x",
+   "serie": 1,
+   "aide": "« ces » annonce plusieurs. Les noms en -eau prennent un x au pluriel."
+  },
+  {
+   "type": "marque",
+   "groupe": "trois bureau",
+   "mot": "trois bureaux",
+   "fin": "x",
+   "serie": 1,
+   "aide": "« trois » annonce plusieurs. Les noms en -eau prennent un x au pluriel."
+  },
+  {
+   "type": "marque",
+   "groupe": "deux drapeau",
+   "mot": "deux drapeaux",
+   "fin": "x",
+   "serie": 1,
+   "aide": "« deux » annonce plusieurs. Les noms en -eau prennent un x au pluriel."
+  },
+  {
+   "type": "marque",
+   "groupe": "les château",
+   "mot": "les châteaux",
+   "fin": "x",
+   "serie": 1,
+   "aide": "« les » annonce plusieurs. Les noms en -eau prennent un x au pluriel."
+  },
+  {
+   "type": "marque",
+   "groupe": "des chameau",
+   "mot": "des chameaux",
+   "fin": "x",
+   "serie": 1,
+   "aide": "« des » annonce plusieurs. Les noms en -eau prennent un x au pluriel."
+  },
+  {
+   "type": "marque",
+   "groupe": "mes corbeau",
+   "mot": "mes corbeaux",
+   "fin": "x",
+   "serie": 1,
+   "aide": "« mes » annonce plusieurs. Les noms en -eau prennent un x au pluriel."
+  },
+  {
+   "type": "marque",
+   "groupe": "tes rideau",
+   "mot": "tes rideaux",
+   "fin": "x",
+   "serie": 1,
+   "aide": "« tes » annonce plusieurs. Les noms en -eau prennent un x au pluriel."
+  },
+  {
+   "type": "marque",
+   "groupe": "ces marteau",
+   "mot": "ces marteaux",
+   "fin": "x",
+   "serie": 1,
+   "aide": "« ces » annonce plusieurs. Les noms en -eau prennent un x au pluriel."
+  },
+  {
+   "type": "marque",
+   "groupe": "trois morceau",
+   "mot": "trois morceaux",
+   "fin": "x",
+   "serie": 1,
+   "aide": "« trois » annonce plusieurs. Les noms en -eau prennent un x au pluriel."
+  },
+  {
+   "type": "marque",
+   "groupe": "deux ruisseau",
+   "mot": "deux ruisseaux",
+   "fin": "x",
+   "serie": 1,
+   "aide": "« deux » annonce plusieurs. Les noms en -eau prennent un x au pluriel."
+  },
+  {
+   "type": "marque",
+   "groupe": "les jeu",
+   "mot": "les jeux",
+   "fin": "x",
+   "serie": 1,
+   "aide": "« les » annonce plusieurs. Les noms en -eu prennent un x au pluriel."
+  },
+  {
+   "type": "marque",
+   "groupe": "des feu",
+   "mot": "des feux",
+   "fin": "x",
+   "serie": 1,
+   "aide": "« des » annonce plusieurs. Les noms en -eu prennent un x au pluriel."
+  },
+  {
+   "type": "marque",
+   "groupe": "mes cheveu",
+   "mot": "mes cheveux",
+   "fin": "x",
+   "serie": 1,
+   "aide": "« mes » annonce plusieurs. Les noms en -eu prennent un x au pluriel."
+  },
+  {
+   "type": "marque",
+   "groupe": "tes neveu",
+   "mot": "tes neveux",
+   "fin": "x",
+   "serie": 1,
+   "aide": "« tes » annonce plusieurs. Les noms en -eu prennent un x au pluriel."
+  },
+  {
+   "type": "marque",
+   "groupe": "mes indice",
+   "mot": "mes indices",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« mes » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "tes preuve",
+   "mot": "tes preuves",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« tes » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "ces carnet",
+   "mot": "ces carnets",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« ces » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "trois badge",
+   "mot": "trois badges",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« trois » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "deux dossier",
+   "mot": "deux dossiers",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« deux » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "les témoin",
+   "mot": "les témoins",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« les » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "des masque",
+   "mot": "des masques",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« des » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "mes lampe",
+   "mot": "mes lampes",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« mes » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "tes crayon",
+   "mot": "tes crayons",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« tes » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "ces empreinte",
+   "mot": "ces empreintes",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« ces » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "trois gardien",
+   "mot": "trois gardiens",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« trois » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "deux cellule",
+   "mot": "deux cellules",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« deux » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "les piste",
+   "mot": "les pistes",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« les » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "des trace",
+   "mot": "des traces",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« des » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "mes serrure",
+   "mot": "mes serrures",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« mes » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "tes message",
+   "mot": "tes messages",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« tes » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "ces secret",
+   "mot": "ces secrets",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« ces » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "trois mandat",
+   "mot": "trois mandats",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« trois » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "deux prison",
+   "mot": "deux prisons",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« deux » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "les enquête",
+   "mot": "les enquêtes",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« les » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "des timbre",
+   "mot": "des timbres",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« des » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "mes ville",
+   "mot": "mes villes",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« mes » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "tes champignon",
+   "mot": "tes champignons",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« tes » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "ces rue",
+   "mot": "ces rues",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« ces » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "trois bonbon",
+   "mot": "trois bonbons",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« trois » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "deux dessin",
+   "mot": "deux dessins",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« deux » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "les lettre",
+   "mot": "les lettres",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« les » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "des village",
+   "mot": "des villages",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« des » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "mes bougie",
+   "mot": "mes bougies",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« mes » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "tes fenêtre",
+   "mot": "tes fenêtres",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« tes » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "ces montre",
+   "mot": "ces montres",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« ces » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "trois sifflet",
+   "mot": "trois sifflets",
+   "fin": "s",
+   "serie": 1,
+   "aide": "« trois » annonce plusieurs : le nom prend un s."
+  },
+  {
+   "type": "marque",
+   "groupe": "un bateau",
+   "mot": "un bateau",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« un » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "mon gâteau",
+   "mot": "mon gâteau",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« mon » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "le tableau",
+   "mot": "le tableau",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« le » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "ce drapeau",
+   "mot": "ce drapeau",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« ce » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "ton chameau",
+   "mot": "ton chameau",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« ton » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "un rideau",
+   "mot": "un rideau",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« un » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "mon morceau",
+   "mot": "mon morceau",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« mon » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "le jeu",
+   "mot": "le jeu",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« le » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "ce cheveu",
+   "mot": "ce cheveu",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« ce » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "cet indice",
+   "mot": "cet indice",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« cet » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "un carnet",
+   "mot": "un carnet",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« un » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "mon dossier",
+   "mot": "mon dossier",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« mon » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "le masque",
+   "mot": "le masque",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« le » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "ce crayon",
+   "mot": "ce crayon",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« ce » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "ton gardien",
+   "mot": "ton gardien",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« ton » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "une piste",
+   "mot": "une piste",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« une » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "ma serrure",
+   "mot": "ma serrure",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« ma » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "le secret",
+   "mot": "le secret",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« le » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "cette prison",
+   "mot": "cette prison",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« cette » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "ton timbre",
+   "mot": "ton timbre",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« ton » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "un champignon",
+   "mot": "un champignon",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« un » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "mon bonbon",
+   "mot": "mon bonbon",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« mon » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "la lettre",
+   "mot": "la lettre",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« la » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "cette bougie",
+   "mot": "cette bougie",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« cette » annonce un seul : le nom reste au singulier, il ne prend rien."
+  },
+  {
+   "type": "marque",
+   "groupe": "ta montre",
+   "mot": "ta montre",
+   "fin": "rien",
+   "serie": 1,
+   "aide": "« ta » annonce un seul : le nom reste au singulier, il ne prend rien."
   }
  ]
 }
