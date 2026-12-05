@@ -137,6 +137,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:4px solid 
 .mode:active{transform:translateY(4px);box-shadow:0 2px 0 var(--key-shadow)}
 .mode.infini{background:var(--teal)}
 .mode.montre{background:var(--red)}
+.mode.cent{background:var(--mustard);color:var(--ink)}
 .mode-name{font-size:clamp(1.2rem,3.4dvh,1.6rem);font-weight:700}
 .mode-desc{font-size:clamp(.85rem,2.1dvh,1rem);opacity:.92}
 .home-info{font-size:clamp(.75rem,1.8dvh,.9rem);color:var(--muted);text-align:center;max-width:40ch;flex:none}
@@ -307,6 +308,9 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:4px solid 
 .hp-btn{font:inherit;font-size:1.05rem;font-weight:700;padding:12px 20px;border-radius:14px;border:3px solid var(--ink);
   background:var(--key);color:var(--key-ink);box-shadow:0 4px 0 var(--key-shadow);cursor:pointer}
 .hp-btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--key-shadow)}
+
+/* ---------- Complément de 100 ---------- */
+.progress.presse{color:var(--red);font-weight:700}
 
 /* ---------- Madame Pagaille : l'ordre alphabétique ---------- */
 .pagaille-zone{flex-wrap:wrap;justify-content:center;align-items:center;align-content:center;gap:4px;width:100%;max-width:100%;padding:2px 4px;

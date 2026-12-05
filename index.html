@@ -85,6 +85,7 @@
     <button class="mode" id="go-coffre"><span class="mode-name">Mode coffre</span><span class="mode-desc" id="desc-coffre"></span></button>
     <button class="mode infini" id="go-infini"><span class="mode-name">Mode infini</span><span class="mode-desc" id="desc-infini"></span></button>
     <button class="mode montre" id="go-montre"><span class="mode-name">Contre la montre</span><span class="mode-desc" id="desc-montre"></span></button>
+    <button class="mode cent" id="go-cent"><span class="mode-name">Complément de 100</span><span class="mode-desc" id="desc-cent"></span></button>
   </div>
   <div class="home-info" id="home-info"></div>
   <div class="foot"><button class="parent-link" id="home-back">Filous</button><button class="parent-link" data-pin>Réglages</button></div>
@@ -252,6 +253,11 @@
         <div class="sub">Nombre de départ maximum (facultatif)</div>
         <div class="field"><input id="s-sub-max" type="number" inputmode="numeric" min="3" max="999" placeholder="ex. 20"></div>
       </div>
+    </div>
+    <div class="group" id="g-cent" data-tab="retenues">
+      <div class="group-head"><h3>Complément de 100</h3></div>
+      <div class="sub">Le calcul arrive toujours à 100 (73 + ? = 100) et l'enfant cherche le nombre qui manque. Ce mode a sa propre série et son propre record ; il ne dépend pas des nombres réglés ci-dessus.</div>
+      <div class="field"><label for="s-cent-temps">Secondes par calcul</label><input id="s-cent-temps" type="number" inputmode="numeric" min="3" max="120" placeholder="15"></div>
     </div>
     <div class="group" id="g-mul" data-tab="tables">
       <div class="group-head"><h3>Multiplications</h3><label class="switch"><input type="checkbox" data-op="mul" aria-label="Multiplications"><span></span></label></div>

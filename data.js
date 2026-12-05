@@ -13,8 +13,9 @@ const FORMS = {
   sub:{ "u-u":["U − U",[2,9],[2,9]], "du-u":["DU − U",[11,99],[2,9]], "du-du":["DU − DU",[20,99],[11,89]], "cdu-du":["CDU − DU",[100,999],[11,99]], "cdu-cdu":["CDU − CDU",[200,999],[100,899]] }
 };
 const PASS = {avec:"Avec", sans:"Sans", mix:"Mélangé"};
+/* centTemps : secondes laissées à l'enfant pour chaque calcul du mode « Complément de 100 ». */
 const DEFAULT_RETENUES = {
-  code:"5472", target:6, reward:"feu",
+  code:"5472", target:6, reward:"feu", centTemps:15,
   add:{on:true, forms:["du+u"], pass:"avec", max:null},
   sub:{on:true, forms:["du-u"], pass:"avec", max:null}
 };

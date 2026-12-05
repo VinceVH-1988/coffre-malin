@@ -1,6 +1,18 @@
 function places(n){ const out=[]; const h=Math.floor(n/100)*100, d=Math.floor(n%100/10)*10, u=n%10; if(h) out.push(h); if(d) out.push(d); if(u) out.push(u); return out; }
 function help(q){
   const {op,a,b,r}=q;
+  if(q.form==="cent"){
+    if(a%10===0){
+      const da=a/10, dr=r/10;
+      return `${a} + ${r} = 100<span class="note">${da} dizaine${da>1?"s":""} et ${dr} dizaine${dr>1?"s":""} font 10 dizaines, c'est-à-dire 100.</span>`;
+    }
+    const u=a%10, versDizaine=10-u, dizaine=a+versDizaine;
+    if(dizaine===100){
+      // au-delà de 90, une seule étape suffit : compléter les unités amène déjà à 100
+      return `${a} + ${r} = 100<span class="note">L'ami de ${u} pour faire 10, c'est ${r} : ${a} est déjà à ${r} de 100.</span>`;
+    }
+    return `${a} + ${versDizaine} = ${dizaine}<br>${dizaine} + ${100-dizaine} = 100<span class="note">L'ami de ${u} pour faire 10, c'est ${versDizaine} : je passe par ${dizaine}. En tout : ${versDizaine} + ${100-dizaine} = ${r}.</span>`;
+  }
   if(op==="add"||op==="sub"){
     const s = op==="add"?"+":"−", f = op==="add" ? (x,y)=>x+y : (x,y)=>x-y;
     if(b<10){
@@ -42,6 +54,9 @@ function comboKeyCalc(filou){
   }
   return k.join("|");
 }
+/* Le mode « Complément de 100 » ne dépend pas des opérations réglées : il a sa propre clé,
+   qui ne varie qu'avec le temps laissé par calcul. */
+function centKey(){ return `${S.filou}:cent:${S.cfgs.retenues.centTemps||15}`; }
 function scopedKey(filou){
   if(filou==="faussaire"){
     const act = S.activite||"dictee";
@@ -99,6 +114,9 @@ function describeKey(key){
   if(filou==="menteur"){
     return rest ? `Le Menteur · thèmes ${rest.split(",").map(t=>MENTEUR_THEME_LABEL[t]||t).join(", ")}` : "Le Menteur · aucun thème";
   }
+  if(filou==="retenues" && rest.indexOf("cent:")===0){
+    return `Complément de 100 · ${rest.slice(5)} secondes par calcul`;
+  }
   if(filou==="retenues"||filou==="tables"||filou==="mix"){
     return describeCombo(rest);
   }
@@ -107,7 +125,7 @@ function describeKey(key){
 const currentRecord = () => S.records[scopedKey(S.filou)]||0;
 /* ---------- statistiques détaillées par épreuve réglée (même clé que les records) ---------- */
 function curStats(){
-  const k = scopedKey(S.filou);
+  const k = S.mode==="cent" ? centKey() : scopedKey(S.filou);
   if(!S.stats[k]) S.stats[k] = {tries:0, errors:0, opens:0};
   return S.stats[k];
 }
@@ -168,7 +186,7 @@ function fitAnswer(){
 
 /* ---------- affichage ---------- */
 function buildBolts(){
-  if(S.mode==="infini"||S.mode==="montre"){ $("bolts-l").innerHTML=""; $("bolts-r").innerHTML=""; return; }
+  if(S.mode==="infini"||S.mode==="montre"||S.mode==="cent"){ $("bolts-l").innerHTML=""; $("bolts-r").innerHTML=""; return; }
   const n=curCfg().target, left=Math.ceil(n/2);
   $("bolts-l").innerHTML = '<span class="bolt"></span>'.repeat(left);
   $("bolts-r").innerHTML = '<span class="bolt"></span>'.repeat(n-left);
@@ -184,11 +202,14 @@ function uniteDe(kind){
 function leadText(){
   const kind = currentKind();
   const unite = uniteDe(kind);
-  $("title").textContent = S.mode==="infini" ? "Mode infini" : S.mode==="montre" ? "Contre la montre" : "Le coffre des Filous";
+  $("title").textContent = S.mode==="infini" ? "Mode infini" : S.mode==="montre" ? "Contre la montre"
+    : S.mode==="cent" ? "Complément de 100" : "Le coffre des Filous";
   $("lead").innerHTML = S.mode==="infini"
     ? `Enchaîne les ${unite} justes le plus longtemps possible.`
     : S.mode==="montre"
     ? `Résous le plus de calculs possible en <b>2 minutes</b>.`
+    : S.mode==="cent"
+    ? `Trouve le nombre qui manque pour arriver à <b>100</b>, en moins de <b>${tempsCent()}</b> secondes.`
     : `Réussis <b>${curCfg().target}</b> ${unite} d'affilée pour ouvrir le coffre. Une seule erreur, et il se referme !`;
 }
 function render(){
@@ -203,7 +224,7 @@ function render(){
   if(kind==="ordre") return renderOrdre();
   if(kind==="intrus") return renderIntrus();
   if(!S.q) return;
-  const q=S.q, txt=`${q.a} ${SYM[q.op]} ${q.b} =`;
+  const q=S.q, txt = q.form==="cent" ? `${q.a} + ? = 100` : `${q.a} ${SYM[q.op]} ${q.b} =`;
   $("calc").textContent = txt; $("calc").classList.toggle("long", txt.length>10);
   const ans=$("answer"); ans.textContent=S.input; ans.classList.toggle("empty",!S.input); fitAnswer();
   const p=$("progress");
@@ -212,6 +233,11 @@ function render(){
     const rem = Math.max(0,montreRemaining), mm=Math.floor(rem/60), ss=String(rem%60).padStart(2,"0");
     p.textContent = `Temps : ${mm}:${ss} · Calculs justes : ${montreScore}`;
     p.classList.remove("rec");
+  }
+  else if(S.mode==="cent"){
+    p.textContent = `${Math.max(0,centRestant)} s · Série : ${S.streak} · Record : ${S.records[S.recKey]||0}`;
+    p.classList.toggle("rec", S.newRec);
+    p.classList.toggle("presse", !S.locked && centRestant<=5);
   }
   else { p.textContent = `Verrous ouverts : ${S.streak} sur ${curCfg().target}`; p.classList.remove("rec"); }
   document.querySelectorAll(".bolt").forEach((el,i)=>el.classList.toggle("done", i<S.streak));
@@ -237,6 +263,8 @@ function applyKindUI(){
   $("pagaille-validate").style.display = kind==="ordre" ? "" : "none";
   $("answer").style.display = (kind==="calc"||kind==="dictee"||kind==="infinitif"||kind==="habiller") ? "flex" : "none";
   $("go-montre").style.display = kind==="calc" ? "flex" : "none";
+  /* Le complément de 100 n'appartient qu'au Faussaire des Retenues. */
+  $("go-cent").style.display = (kind==="calc" && S.filou==="retenues") ? "flex" : "none";
 }
 function goHome(){
   stopFx(); clearMontreInterval(); S.locked=true; $("catch").classList.remove("show");
@@ -258,18 +286,47 @@ function goHome(){
   if(kind==="calc"){
     const recMontre = S.records["montre:"+scopedKey(S.filou)]||0;
     $("desc-montre").textContent = recMontre ? `Le plus de calculs en 2 minutes. Ton record : ${recMontre}` : `Le plus de calculs en 2 minutes. Établis ton premier record !`;
+    const recCent = S.records[centKey()]||0;
+    $("desc-cent").textContent = recCent
+      ? `Le nombre qui manque pour faire 100, en ${tempsCent()} s. Ton record : ${recCent}`
+      : `Le nombre qui manque pour faire 100, en ${tempsCent()} s. Établis ton premier record !`;
   }
   $("home-info").textContent = (kind==="calc" ? "Calculs : " : "Épreuve : ") + describeKey(scopedKey(S.filou));
   $("home").classList.add("show");
 }
 function startMode(m){
-  S.mode=m; S.recKey = m==="montre" ? "montre:"+scopedKey(S.filou) : scopedKey(S.filou); S.newRec=false;
+  S.mode=m;
+  S.recKey = m==="montre" ? "montre:"+scopedKey(S.filou) : m==="cent" ? centKey() : scopedKey(S.filou);
+  S.newRec=false;
   $("home").classList.remove("show"); restart();
 }
 
 /* ---------- contre la montre ---------- */
 let montreInterval=null, montreRemaining=120, montreScore=0;
-function clearMontreInterval(){ if(montreInterval){ clearInterval(montreInterval); montreInterval=null; } }
+/* Arrête tous les comptes à rebours : celui du contre la montre et celui du complément de 100. */
+function clearMontreInterval(){
+  if(montreInterval){ clearInterval(montreInterval); montreInterval=null; }
+  if(centInterval){ clearInterval(centInterval); centInterval=null; }
+}
+
+/* ---------- complément de 100 : un compte à rebours par calcul ---------- */
+let centInterval=null, centRestant=15;
+function tempsCent(){ return Math.max(3, parseInt(S.cfgs.retenues.centTemps,10)||15); }
+function lanceChronoCent(){
+  if(centInterval){ clearInterval(centInterval); centInterval=null; }
+  centRestant = tempsCent();
+  centInterval = setInterval(centTick, 1000);
+  render();
+}
+function centTick(){
+  if(S.locked) return;              // en pause tant que l'aide est affichée
+  centRestant--;
+  render();
+  if(centRestant<=0){
+    if(centInterval){ clearInterval(centInterval); centInterval=null; }
+    calcEchec(`Le temps est écoulé ! Il fallait <b>${S.q.r}</b> pour arriver à 100.`);
+  }
+}
 function montreTick(){
   if(S.locked) return;
   montreRemaining--; render();
@@ -308,7 +365,7 @@ function submit(){
       render(); return generate();
     }
     S.streak++; saveStats();
-    if(S.mode==="infini"){
+    if(S.mode==="infini"||S.mode==="cent"){
       const prev=S.records[S.recKey]||0;
       if(S.streak>prev){ S.records[S.recKey]=S.streak; store.set(pk("coffre-records",ACTIVE_ID),S.records); }
       if(!S.newRec && S.base>0 && S.streak>S.base){ S.newRec=true; fireworks(1800); }
@@ -317,29 +374,33 @@ function submit(){
     if(S.streak>=curCfg().target){ render(); return openVault(); }
     generate();
   }else{
-    curStats().errors++; saveStats();
-    const v=VILLAIN[S.q.op];
-    $("catch-who").innerHTML = ART[v.art];
-    let msg = `Tu as écrit <b>${S.input}</b>. La bonne réponse était <b>${S.q.r}</b>.`;
-    if(S.mode==="montre"){
-      $("catch-title").textContent = `${v.name} t'a eu !`;
-      msg += `<br>Calculs justes jusqu'ici : <b>${montreScore}</b>`;
-      $("catch-ok").textContent = "Je continue";
-    }else if(S.mode==="infini"){
-      $("catch-title").textContent = `${v.name} t'a eu !`;
-      const rec=S.records[S.recKey]||0;
-      msg += S.newRec ? `<br><b>Nouveau record : ${S.streak} !</b>` : (S.base===0 && S.streak>0 ? `<br>Série : <b>${S.streak}</b>. C'est ton premier record !` : `<br>Série : <b>${S.streak}</b> · Record : <b>${rec}</b>`);
-      $("catch-ok").textContent = "Je continue";
-    }else{
-      $("catch-title").textContent = `${v.name} a refermé le coffre !`;
-      $("catch-ok").textContent = "Je recommence";
-    }
-    $("catch-msg").innerHTML = msg;
-    $("steps").innerHTML = help(S.q);
-    S.streak=0; S.newRec=false; S.locked=true;
-    $("vault").classList.remove("shake"); void $("vault").offsetWidth; $("vault").classList.add("shake");
-    render(); $("catch").classList.add("show"); $("catch-ok").focus();
+    calcEchec(`Tu as écrit <b>${S.input}</b>. La bonne réponse était <b>${S.q.r}</b>.`);
   }
+}
+/* Fin de calcul ratée : mauvaise réponse, ou temps écoulé dans le complément de 100. */
+function calcEchec(msgDebut){
+  curStats().errors++; saveStats();
+  const v=VILLAIN[S.q.op];
+  $("catch-who").innerHTML = ART[v.art];
+  let msg = msgDebut;
+  if(S.mode==="montre"){
+    $("catch-title").textContent = `${v.name} t'a eu !`;
+    msg += `<br>Calculs justes jusqu'ici : <b>${montreScore}</b>`;
+    $("catch-ok").textContent = "Je continue";
+  }else if(S.mode==="infini"||S.mode==="cent"){
+    $("catch-title").textContent = `${v.name} t'a eu !`;
+    const rec=S.records[S.recKey]||0;
+    msg += S.newRec ? `<br><b>Nouveau record : ${S.streak} !</b>` : (S.base===0 && S.streak>0 ? `<br>Série : <b>${S.streak}</b>. C'est ton premier record !` : `<br>Série : <b>${S.streak}</b> · Record : <b>${rec}</b>`);
+    $("catch-ok").textContent = "Je continue";
+  }else{
+    $("catch-title").textContent = `${v.name} a refermé le coffre !`;
+    $("catch-ok").textContent = "Je recommence";
+  }
+  $("catch-msg").innerHTML = msg;
+  $("steps").innerHTML = help(S.q);
+  S.streak=0; S.newRec=false; S.locked=true;
+  $("vault").classList.remove("shake"); void $("vault").offsetWidth; $("vault").classList.add("shake");
+  render(); $("catch").classList.add("show"); $("catch-ok").focus();
 }
 function openVault(){
   S.locked=true; curStats().opens++; saveStats();
@@ -408,6 +469,7 @@ $("filous-back").addEventListener("click",showProfiles);
 $("go-coffre").addEventListener("click",()=>startMode("coffre"));
 $("go-infini").addEventListener("click",()=>startMode("infini"));
 $("go-montre").addEventListener("click",()=>startMode("montre"));
+$("go-cent").addEventListener("click",()=>startMode("cent"));
 
 /* ---------- feu d'artifice ---------- */
 let fxRun=null;
@@ -631,6 +693,7 @@ function fillSettings(){
     }
     $("s-add-max").value = dr.add.max || "";
     $("s-sub-max").value = dr.sub.max || "";
+    $("s-cent-temps").value = dr.centTemps || 15;
   }else if(settingsTab==="tables"){
     const dt=draft.tables;
     for(const op of ["mul","div"]){
@@ -684,6 +747,7 @@ $("s-radical-preecrit").addEventListener("change",e=>{ draft.deguiseur.habiller.
 $("s-code").addEventListener("input",e=>{ cfgAt(draft,settingsTab).code=e.target.value.replace(/\D/g,""); });
 $("s-pin").addEventListener("input",e=>{ draftPin=e.target.value.replace(/\D/g,"").slice(0,4); });
 $("s-target").addEventListener("input",e=>{ cfgAt(draft,settingsTab).target=e.target.value; });
+$("s-cent-temps").addEventListener("input",e=>{ const v=parseInt(e.target.value,10); draft.retenues.centTemps = isNaN(v)?15:v; });
 $("s-add-max").addEventListener("input",e=>{ const v=parseInt(e.target.value,10); draft.retenues.add.max = (e.target.value===""||isNaN(v)) ? null : v; });
 $("s-sub-max").addEventListener("input",e=>{ const v=parseInt(e.target.value,10); draft.retenues.sub.max = (e.target.value===""||isNaN(v)) ? null : v; });
 let draftPin = "0000";
@@ -717,6 +781,7 @@ $("s-save").addEventListener("click",async ()=>{
   }
 
   const dr=draft.retenues, dt=draft.tables;
+  dr.centTemps = Math.min(120, Math.max(3, parseInt(dr.centTemps,10)||15));
 
   if(dr.add.max!=null){
     dr.add.max = Math.max(1, parseInt(dr.add.max,10)||0);

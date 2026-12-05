@@ -8,7 +8,7 @@ const S = {
     menteur:clone(DEFAULT_MENTEUR_CFG)
   },
   stats:{tries:0,errors:0,best:0,opens:0}, records:{}, mode:"coffre", recKey:"", newRec:false, streak:0,
-  q:null, word:null, lastWord:"", spoken:false, item:null, lastItem:"", picked:null, itemIsFaux:false,
+  q:null, lastCent:0, word:null, lastWord:"", spoken:false, item:null, lastItem:"", picked:null, itemIsFaux:false,
   dItem:null, lastDItem:"", selectedTokens:[], verbeStep:"find",
   cItem:null, lastCItem:"",
   pItem:null, lastPItem:"", pOrdre:[], pMots:[],
