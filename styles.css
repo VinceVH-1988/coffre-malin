@@ -145,6 +145,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:4px solid 
 .mode.infini{background:var(--teal)}
 .mode.montre{background:var(--red)}
 .mode.cent{background:var(--mustard);color:var(--ink)}
+.mode.dictee{background:var(--navy)}
 .mode-name{font-size:clamp(1.2rem,3.4dvh,1.6rem);font-weight:700}
 .mode-desc{font-size:clamp(.85rem,2.1dvh,1rem);opacity:.92}
 .home-info{font-size:clamp(.75rem,1.8dvh,.9rem);color:var(--muted);text-align:center;max-width:40ch;flex:none}
@@ -285,6 +286,10 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:4px solid 
 .cursive{font-family:var(--cursive)}
 .word-zones{display:flex;flex-wrap:nowrap;white-space:nowrap;justify-content:center;align-items:baseline;gap:2px;font-size:min(1.35rem,7.5cqw);color:var(--panel-ink);line-height:var(--cursive-lh);padding:0 6px;width:100%;max-width:100%;overflow:hidden}
 .word-zones span{white-space:pre}
+/* Une phrase dictée est trop longue pour tenir sur une ligne : elle passe à la ligne
+   au lieu d'être réduite jusqu'à l'illisible. */
+.word-zones.phrase{flex-wrap:wrap;white-space:normal;font-size:min(1.05rem,5.6cqw)}
+.word-zones.phrase span{white-space:normal}
 .word-zones .blankzone{display:inline-flex;align-items:center;justify-content:center;min-width:.9em;padding:0 .1em;border-bottom:3px solid var(--mustard);color:var(--mustard);font-weight:700}
 .word-zones .zonebtn{font:inherit;font-family:var(--cursive);font-size:inherit;line-height:var(--cursive-lh);color:var(--panel-ink);background:none;border:none;border-bottom:3px solid transparent;padding:0 .05em;cursor:pointer;min-width:.5em;min-height:1.2em}
 .word-zones .blankzone{line-height:var(--cursive-lh)}
@@ -316,6 +321,10 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:4px solid 
 .hp-btn{font:inherit;font-size:1.05rem;font-weight:700;padding:12px 20px;border-radius:14px;border:3px solid var(--ink);
   background:var(--key);color:var(--key-ink);box-shadow:0 4px 0 var(--key-shadow);cursor:pointer}
 .hp-btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--key-shadow)}
+.hp-btn.juste{background:var(--teal);color:#fff}
+.hp-btn.faux{background:var(--red);color:#fff}
+#dictee-pad2{display:none;flex-wrap:wrap}
+#dictee-pad2.show{display:flex}
 
 /* ---------- Complément de 100 ---------- */
 .progress.presse{color:var(--red);font-weight:700}

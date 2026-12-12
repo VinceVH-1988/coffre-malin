@@ -192,7 +192,7 @@ function fitAnswer(){
 
 /* ---------- affichage ---------- */
 function buildBolts(){
-  if(S.mode==="infini"||S.mode==="montre"||S.mode==="cent"){ $("bolts-l").innerHTML=""; $("bolts-r").innerHTML=""; return; }
+  if(S.mode==="infini"||S.mode==="montre"||S.mode==="cent"||S.mode==="dictee"){ $("bolts-l").innerHTML=""; $("bolts-r").innerHTML=""; return; }
   const n=curCfg().target, left=Math.ceil(n/2);
   $("bolts-l").innerHTML = '<span class="bolt"></span>'.repeat(left);
   $("bolts-r").innerHTML = '<span class="bolt"></span>'.repeat(n-left);
@@ -210,13 +210,15 @@ function leadText(){
   const kind = currentKind();
   const unite = uniteDe(kind);
   $("title").textContent = S.mode==="infini" ? "Mode infini" : S.mode==="montre" ? "Contre la montre"
-    : S.mode==="cent" ? "Complément de 100" : "Le coffre des Filous";
+    : S.mode==="cent" ? "Complément de 100" : S.mode==="dictee" ? "Dictée" : "Le coffre des Filous";
   $("lead").innerHTML = S.mode==="infini"
     ? `Enchaîne les ${unite} justes le plus longtemps possible.`
     : S.mode==="montre"
     ? `Résous le plus de calculs possible en <b>2 minutes</b>.`
     : S.mode==="cent"
     ? `Trouve le nombre qui manque pour arriver à <b>100</b>, en moins de <b>${tempsCent()}</b> secondes.`
+    : S.mode==="dictee"
+    ? `Écoute, écris sur ton cahier, puis compare avec la bonne orthographe.`
     : `Réussis <b>${curCfg().target}</b> ${unite} d'affilée pour ouvrir le coffre. Une seule erreur, et il se referme !`;
 }
 function render(){
@@ -259,7 +261,8 @@ function applyKindUI(){
   const isPag = kind==="ordre"||kind==="intrus";
   const isVol = kind==="nombre"||kind==="marque";
   $("pad").style.display = kind==="calc" ? "grid" : "none";
-  $("dictee-pad").classList.toggle("show", kind==="dictee"||kind==="infinitif"||kind==="habiller");
+  $("dictee-pad").classList.toggle("show", kind==="infinitif"||kind==="habiller");
+  $("dictee-pad2").classList.toggle("show", kind==="dictee");
   $("choice-pad").classList.toggle("show", kind==="trou"||kind==="correction"||kind==="marque");
   $("nombre-pad").classList.toggle("show", kind==="nombre");
   $("verbe-pad").classList.toggle("show", kind==="verbe");
@@ -272,10 +275,15 @@ function applyKindUI(){
   $("pagaille-zone").style.display = isPag ? "flex" : "none";
   $("pagaille-pad").classList.toggle("show", isPag);
   $("pagaille-validate").style.display = kind==="ordre" ? "" : "none";
-  $("answer").style.display = (kind==="calc"||kind==="dictee"||kind==="infinitif"||kind==="habiller") ? "flex" : "none";
+  $("answer").style.display = (kind==="calc"||kind==="infinitif"||kind==="habiller") ? "flex" : "none";
   $("go-montre").style.display = kind==="calc" ? "flex" : "none";
   /* Le complément de 100 n'appartient qu'au Faussaire des Retenues. */
   $("go-cent").style.display = (kind==="calc" && S.filou==="retenues") ? "flex" : "none";
+  /* La dictée n'a ni coffre ni mode infini : l'enfant choisit combien de mots il veut écrire. */
+  const estDictee = kind==="dictee";
+  for(const id of ["go-coffre","go-infini"]) $(id).style.display = estDictee ? "none" : "";
+  if(estDictee) $("go-montre").style.display = "none";
+  for(const id of ["go-d10","go-d20","go-d30"]) $(id).style.display = estDictee ? "flex" : "none";
 }
 function goHome(){
   stopFx(); clearMontreInterval(); S.locked=true; $("catch").classList.remove("show");
@@ -301,6 +309,12 @@ function goHome(){
     $("desc-cent").textContent = recCent
       ? `Le nombre qui manque pour faire 100, en ${tempsCent()} s. Ton record : ${recCent}`
       : `Le nombre qui manque pour faire 100, en ${tempsCent()} s. Établis ton premier record !`;
+  }
+  if(kind==="dictee"){
+    const nbPhrases = poolFaussaire().filter(estPhrase).length;
+    const suite = nbPhrases ? `, puis ${nbPhrases} phrase${nbPhrases>1?"s":""}` : "";
+    for(const [id,n] of [["desc-d10",10],["desc-d20",20],["desc-d30",30]])
+      $(id).textContent = `${n} mots${suite}. Tu écris sur ton cahier.`;
   }
   $("home-info").textContent = (kind==="calc" ? "Calculs : " : "Épreuve : ") + describeKey(scopedKey(S.filou));
   $("home").classList.add("show");
@@ -426,6 +440,7 @@ function openVault(){
   $("lead").textContent="Bravo inspecteur, les Filous sont battus !";
 }
 function restart(){
+  if(S.mode==="dictee") return demarrerDictee(S.dicteeTotal||10);
   if(minuteurDue()) return showMinuteurLock();
   stopFx(); clearMontreInterval(); $("vault").classList.remove("open"); $("pad").style.visibility="visible"; $("again").style.display="none";
   applyKindUI(); $("word-note").textContent="";
@@ -450,9 +465,10 @@ $("verbe-validate").addEventListener("click", submitVerbe);
 $("hp-habille").addEventListener("click", ()=>submitHabille("habille"));
 $("hp-pyjama").addEventListener("click", ()=>submitHabille("pyjama"));
 $("word-listen").addEventListener("click", ()=>{
-  if(!S.word) return;
-  speakText(S.word.mot);
-  S.spoken=true; render();
+  const it = itemDictee();
+  if(!it) return;
+  speakText(it.mot);
+  S.spoken = true; render();
 });
 document.addEventListener("keydown",e=>{
   if($("settings").classList.contains("show") || $("profiles").classList.contains("show") || $("filous").classList.contains("show") || $("avatarcreate").classList.contains("show")) return;
@@ -481,6 +497,9 @@ $("go-coffre").addEventListener("click",()=>startMode("coffre"));
 $("go-infini").addEventListener("click",()=>startMode("infini"));
 $("go-montre").addEventListener("click",()=>startMode("montre"));
 $("go-cent").addEventListener("click",()=>startMode("cent"));
+$("go-d10").addEventListener("click",()=>demarrerDictee(10));
+$("go-d20").addEventListener("click",()=>demarrerDictee(20));
+$("go-d30").addEventListener("click",()=>demarrerDictee(30));
 
 /* ---------- feu d'artifice ---------- */
 let fxRun=null;
@@ -673,7 +692,9 @@ function fillSettings(){
   document.querySelectorAll("[data-tab]").forEach(el=>{ el.style.display = (settingsScope==="child" && el.dataset.tab===settingsTab) ? "" : "none"; });
   const tabLabel = epreuveTabs.flatMap(g=>g.tabs).find(t=>t[0]===settingsTab)[1];
   $("coffre-tab-title").textContent = "Mode coffre — " + tabLabel;
-  $("g-coffre-mode").style.display = (settingsScope==="child" && settingsTab!=="menteur") ? "" : "none";
+  /* Ni Le Menteur ni la dictée n'ont de coffre : la dictée se règle par le nombre de mots, choisi par l'enfant. */
+  const sansCoffre = settingsTab==="menteur" || settingsTab==="faussaire:dictee";
+  $("g-coffre-mode").style.display = (settingsScope==="child" && !sansCoffre) ? "" : "none";
 
   const d=cfgAt(draft,settingsTab);
   $("s-pin").value=PIN;
@@ -684,7 +705,8 @@ function fillSettings(){
     $("f-code").style.display = d.reward==="code" ? "" : "none";
   }
 
-  const keys=Object.keys(draftRecords).filter(k=>draftRecords[k]>0).sort((a,b)=>draftRecords[b]-draftRecords[a]);
+  let keys=Object.keys(draftRecords).filter(k=>draftRecords[k]>0).sort((a,b)=>draftRecords[b]-draftRecords[a]);
+  keys = keys.filter(k=>!k.replace(/^montre:/,"").startsWith("faussaire:dictee"));
   $("recs").innerHTML = keys.length ? keys.map(k=>{
     const isMontre = k.startsWith("montre:");
     const base = isMontre ? k.slice(7) : k;
@@ -755,7 +777,11 @@ function fillSettings(){
   const statKeys=Object.keys(draftStats).filter(k=>draftStats[k].tries>0).sort((a,b)=>draftStats[b].tries-draftStats[a].tries);
   $("stats").innerHTML = statKeys.length ? statKeys.map(k=>{
     const s=draftStats[k], rate=s.tries?Math.round(100*(s.tries-s.errors)/s.tries):0;
-    return `<li><span>${describeKey(k)}</span><b>${s.tries} essai${s.tries>1?"s":""} · ${rate} % · ${s.opens} coffre${s.opens>1?"s":""}</b></li>`;
+    const estDictee = k.startsWith("faussaire:dictee");
+    const fin = estDictee
+      ? `${s.opens} séance${s.opens>1?"s":""}`
+      : `${s.opens} coffre${s.opens>1?"s":""}`;
+    return `<li><span>${describeKey(k)}</span><b>${s.tries} essai${s.tries>1?"s":""} · ${rate} % · ${fin}</b></li>`;
   }).join("") : "<li><span>Aucune statistique pour l'instant.</span></li>";
   fillSettingsProfiles();
 }

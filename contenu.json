@@ -1,6 +1,6 @@
 {
- "version": "0.11.0",
- "date": "2026-12-14",
+ "version": "0.13.0",
+ "date": "2026-12-12",
  "dictee": [
   {
    "mot": "lundi",
@@ -494,6 +494,133 @@
    "mot": "un âne",
    "serie": 9,
    "piege": "â, ss au féminin (une ânesse)"
+  },
+  {
+   "mot": "la fête de Noël",
+   "serie": 10,
+   "piege": "ê sur fête ; Noël prend une majuscule et un tréma sur le e"
+  },
+  {
+   "mot": "ensemble",
+   "serie": 10,
+   "piege": "en au début, puis em devant b"
+  },
+  {
+   "mot": "la photo",
+   "serie": 10,
+   "piege": "ph qui chante f, s du pluriel"
+  },
+  {
+   "mot": "aimer",
+   "serie": 10,
+   "piege": "ai, infinitif en er"
+  },
+  {
+   "mot": "ma famille",
+   "serie": 10,
+   "piege": "ill"
+  },
+  {
+   "mot": "partager",
+   "serie": 10,
+   "piege": "infinitif en er, g qui chante j devant le e"
+  },
+  {
+   "mot": "un moment formidable",
+   "serie": 10,
+   "piege": "t muet à la fin de moment"
+  },
+  {
+   "mot": "joyeux",
+   "serie": 10,
+   "piege": "y, eux au masculin qui devient euse au féminin"
+  },
+  {
+   "mot": "merci",
+   "serie": 10,
+   "piege": "c qui chante s"
+  },
+  {
+   "mot": "je t'aime",
+   "serie": 10,
+   "piege": "apostrophe : t' mis pour te"
+  },
+  {
+   "mot": "Pendant les vacances, les élèves se reposent.",
+   "serie": 1,
+   "piege": "vacances : c puis s du pluriel ; élèves : é puis è",
+   "type": "phrase",
+   "niveau": 2
+  },
+  {
+   "mot": "Je dessine une œuvre comme un artiste.",
+   "serie": 2,
+   "piege": "dessine : ss ; œuvre : le œ collé",
+   "type": "phrase",
+   "niveau": 1
+  },
+  {
+   "mot": "Tu imagines une nouvelle pièce de théâtre.",
+   "serie": 2,
+   "piege": "imagines : s de la 2e personne ; théâtre : th et â",
+   "type": "phrase",
+   "niveau": 2
+  },
+  {
+   "mot": "Il habite dans une grande ville.",
+   "serie": 3,
+   "piege": "habite : h muet ; ville : ll",
+   "type": "phrase",
+   "niveau": 1
+  },
+  {
+   "mot": "Je colle un timbre sur mon enveloppe.",
+   "serie": 3,
+   "piege": "colle : ll ; timbre : im devant b ; enveloppe : pp",
+   "type": "phrase",
+   "niveau": 2
+  },
+  {
+   "mot": "J'utilise les instruments de mesure.",
+   "serie": 5,
+   "piege": "instruments : in, t muet, s du pluriel",
+   "type": "phrase",
+   "niveau": 1
+  },
+  {
+   "mot": "En troisième année, je découvre six familles de grandeurs.",
+   "serie": 5,
+   "piege": "troisième : è ; année : nn puis ée ; familles : ill",
+   "type": "phrase",
+   "niveau": 2
+  },
+  {
+   "mot": "Je regarde l'heure sur ma montre.",
+   "serie": 6,
+   "piege": "heure : h muet ; l'heure : apostrophe",
+   "type": "phrase",
+   "niveau": 1
+  },
+  {
+   "mot": "Saint-Nicolas nous apporte des bonbons.",
+   "serie": 9,
+   "piege": "Saint-Nicolas : majuscules et trait d'union ; bonbons : n devant b, s du pluriel",
+   "type": "phrase",
+   "niveau": 1
+  },
+  {
+   "mot": "J'aime partager des moments joyeux en famille.",
+   "serie": 10,
+   "piege": "moments : t muet et s du pluriel ; joyeux : y et x ; famille : ill",
+   "type": "phrase",
+   "niveau": 1
+  },
+  {
+   "mot": "Nous aimons faire des photos tous ensemble.",
+   "serie": 10,
+   "piege": "photos : ph et s du pluriel ; ensemble : em devant b, et jamais de s",
+   "type": "phrase",
+   "niveau": 2
   }
  ],
  "deguiseur": [
@@ -10973,6 +11100,244 @@
     "c"
    ],
    "faux": "une ânese"
+  },
+  {
+   "mot": "la fête de Noël",
+   "serie": 10,
+   "piege": "ê sur fête",
+   "zones": [
+    "la f",
+    "ê",
+    "te de Noël"
+   ],
+   "blank": 1,
+   "choices": [
+    "ê",
+    "e",
+    "è"
+   ],
+   "faux": "la fete de Noël"
+  },
+  {
+   "mot": "la fête de Noël",
+   "serie": 10,
+   "piege": "tréma sur le e de Noël",
+   "zones": [
+    "la fête de No",
+    "ë",
+    "l"
+   ],
+   "blank": 1,
+   "choices": [
+    "ë",
+    "e",
+    "é"
+   ],
+   "faux": "la fête de Noel"
+  },
+  {
+   "mot": "ensemble",
+   "serie": 10,
+   "piege": "em devant b",
+   "zones": [
+    "ens",
+    "em",
+    "ble"
+   ],
+   "blank": 1,
+   "choices": [
+    "em",
+    "en",
+    "am"
+   ],
+   "faux": "ensenble"
+  },
+  {
+   "mot": "la photo",
+   "serie": 10,
+   "piege": "ph qui chante f",
+   "zones": [
+    "la ",
+    "ph",
+    "oto"
+   ],
+   "blank": 1,
+   "choices": [
+    "ph",
+    "f",
+    "v"
+   ],
+   "faux": "la foto"
+  },
+  {
+   "mot": "les photos",
+   "serie": 10,
+   "piege": "s du pluriel",
+   "zones": [
+    "les photo",
+    "s",
+    ""
+   ],
+   "blank": 1,
+   "choices": [
+    "s",
+    "x",
+    "t"
+   ],
+   "faux": "les photox"
+  },
+  {
+   "mot": "aimer",
+   "serie": 10,
+   "piege": "ai",
+   "zones": [
+    "",
+    "ai",
+    "mer"
+   ],
+   "blank": 1,
+   "choices": [
+    "ai",
+    "è",
+    "ê"
+   ],
+   "faux": "èmer"
+  },
+  {
+   "mot": "ma famille",
+   "serie": 10,
+   "piege": "ill",
+   "zones": [
+    "ma fam",
+    "ill",
+    "e"
+   ],
+   "blank": 1,
+   "choices": [
+    "ill",
+    "y",
+    "i"
+   ],
+   "faux": "ma famye"
+  },
+  {
+   "mot": "partager",
+   "serie": 10,
+   "piege": "g qui chante j",
+   "zones": [
+    "parta",
+    "g",
+    "er"
+   ],
+   "blank": 1,
+   "choices": [
+    "g",
+    "j",
+    "ge"
+   ],
+   "faux": "partajer"
+  },
+  {
+   "mot": "un moment formidable",
+   "serie": 10,
+   "piege": "t muet",
+   "zones": [
+    "un momen",
+    "t",
+    " formidable"
+   ],
+   "blank": 1,
+   "choices": [
+    "t",
+    "d",
+    "s"
+   ],
+   "faux": "un momend formidable"
+  },
+  {
+   "mot": "joyeux",
+   "serie": 10,
+   "piege": "y",
+   "zones": [
+    "jo",
+    "y",
+    "eux"
+   ],
+   "blank": 1,
+   "choices": [
+    "y",
+    "i",
+    "ill"
+   ],
+   "faux": "joieux"
+  },
+  {
+   "mot": "joyeux",
+   "serie": 10,
+   "piege": "x au masculin",
+   "zones": [
+    "joye",
+    "ux",
+    ""
+   ],
+   "blank": 1,
+   "choices": [
+    "ux",
+    "us",
+    "u"
+   ],
+   "faux": "joyeus"
+  },
+  {
+   "mot": "joyeuse",
+   "serie": 10,
+   "piege": "euse au féminin",
+   "zones": [
+    "joy",
+    "euse",
+    ""
+   ],
+   "blank": 1,
+   "choices": [
+    "euse",
+    "euze",
+    "eusse"
+   ],
+   "faux": "joyeuze"
+  },
+  {
+   "mot": "merci",
+   "serie": 10,
+   "piege": "c qui chante s",
+   "zones": [
+    "mer",
+    "c",
+    "i"
+   ],
+   "blank": 1,
+   "choices": [
+    "c",
+    "ç",
+    "s"
+   ],
+   "faux": "merçi"
+  },
+  {
+   "mot": "je t'aime",
+   "serie": 10,
+   "piege": "e final : je t'aime",
+   "zones": [
+    "je t'aim",
+    "e",
+    ""
+   ],
+   "blank": 1,
+   "choices": [
+    "e",
+    "es",
+    "ent"
+   ],
+   "faux": "je t'aimes"
   }
  ],
  "menteur": [

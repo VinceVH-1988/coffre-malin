@@ -57,7 +57,7 @@ function generate(){
     S.lastCent=q.a; S.q=q; S.input=""; render(); lanceChronoCent();
     return;
   }
-  if(kind==="dictee") return generateWord();
+  if(kind==="dictee") return;   // la dictée déroule sa séance, elle ne tire pas mot à mot
   if(kind==="trou"||kind==="correction") return generateItem();
   if(kind==="verbe"||kind==="habille"||kind==="infinitif") return generateDItem();
   if(kind==="habiller") return generateCItem();

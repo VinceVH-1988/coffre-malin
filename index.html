@@ -35,8 +35,8 @@
         <div class="calc" id="calc"></div>
         <button type="button" class="btn listen-btn" id="word-listen" style="display:none">Écouter</button>
         <div class="answer empty" id="answer" aria-live="polite"></div>
-        <div class="word-note" id="word-note" aria-live="polite"></div>
         <div class="word-zones cursive" id="word-zones" style="display:none"></div>
+        <div class="word-note" id="word-note" aria-live="polite"></div>
         <div class="sentence-zone cursive" id="sentence-zone" style="display:none"></div>
         <div class="pagaille-zone" id="pagaille-zone" style="display:none"></div>
         <div class="progress" id="progress"></div>
@@ -58,6 +58,12 @@
 
   <div class="choice-pad" id="choice-pad">
     <div class="choices" id="word-choices"></div>
+  </div>
+
+  <div class="verbe-pad" id="dictee-pad2">
+    <button type="button" class="btn teal" id="dic-ecrit">J'ai écrit</button>
+    <button type="button" class="hp-btn juste" id="dic-juste">J'avais juste</button>
+    <button type="button" class="hp-btn faux" id="dic-faux">J'avais faux</button>
   </div>
 
   <div class="verbe-pad" id="verbe-pad">
@@ -91,6 +97,9 @@
     <button class="mode infini" id="go-infini"><span class="mode-name">Mode infini</span><span class="mode-desc" id="desc-infini"></span></button>
     <button class="mode montre" id="go-montre"><span class="mode-name">Contre la montre</span><span class="mode-desc" id="desc-montre"></span></button>
     <button class="mode cent" id="go-cent"><span class="mode-name">Complément de 100</span><span class="mode-desc" id="desc-cent"></span></button>
+    <button class="mode dictee" id="go-d10"><span class="mode-name">10 mots</span><span class="mode-desc" id="desc-d10"></span></button>
+    <button class="mode dictee" id="go-d20"><span class="mode-name">20 mots</span><span class="mode-desc" id="desc-d20"></span></button>
+    <button class="mode dictee" id="go-d30"><span class="mode-name">30 mots</span><span class="mode-desc" id="desc-d30"></span></button>
   </div>
   <div class="home-info" id="home-info"></div>
   <div class="foot"><button class="parent-link" id="home-back">Filous</button><button class="parent-link" data-pin>Réglages</button></div>
